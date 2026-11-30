@@ -5,12 +5,25 @@ from PIL import Image
 
 
 
-##root = Tk()
-##root.attributes('-fullscreen',True)
-##root.mainloop()
-class PhotoImage(name=None, cnf={}, master=None):
+window = tk.Tk()
+window.attributes('-fullscreen',True)
 
-    image_one = PhotoImage(Nanci_test.webp)
+
+Nanci = tk.PhotoImage(file="Nanci.png")
+Nanci = Nanci.subsample(2, 2)
+
+Nanci_label = tk.Label(window, image=Nanci)
+Nanci_label.place(relx=0.5, rely=0.5, anchor="center")
+
+window.mainloop()
+
+
+# window = tk.Tk()
+# window.title("Hello")
+
+#class PhotoImage(name=None, cnf={}, master=None):
+
+   # image_one = PhotoImage(Nanci_test.webp)
 
 
 
