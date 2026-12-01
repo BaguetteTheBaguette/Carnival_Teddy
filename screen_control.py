@@ -1,29 +1,24 @@
 import tkinter as tk
 from tkinter import *
 from tkinter import ttk
-from PIL import Image
 
+from PIL import Image
+photos = ["rpsls_button.PNG", "rock_button.PNG", "paper_button.PNG"]
 
 
 window = tk.Tk()
 window.attributes('-fullscreen',True)
 
 
-Nanci = tk.PhotoImage(file="Nanci.png")
-Nanci = Nanci.subsample(2, 2)
-
-Nanci_label = tk.Label(window, image=Nanci)
-Nanci_label.place(relx=0.5, rely=0.5, anchor="center")
+rpsls = tk.PhotoImage(file=photos[0])
+rpsls = rpsls.subsample(1, 1)
+rpsls = tk.Label(window, image=rpsls)
+rpsls.place(relx=0.25, rely=0.25, anchor="center")
 
 window.mainloop()
 
 
-# window = tk.Tk()
-# window.title("Hello")
 
-#class PhotoImage(name=None, cnf={}, master=None):
-
-   # image_one = PhotoImage(Nanci_test.webp)
 
 
 
