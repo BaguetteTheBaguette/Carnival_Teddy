@@ -34,7 +34,7 @@ def play_rpsls():
 
 
 
-play_rpsls() #runs this function
+#play_rpsls() #runs this function
 
 
 
