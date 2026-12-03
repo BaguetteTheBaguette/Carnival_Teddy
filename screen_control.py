@@ -3,19 +3,26 @@ from tkinter import *
 from tkinter import ttk
 
 from PIL import Image
-photos = ["rpsls_button.PNG", "rock_button.PNG", "paper_button.PNG"]
+photos = ["rpsls_button.PNG", "red_button.PNG", "simon_button.PNG" "fourth_button.PNG", "rock_button.PNG", "paper_button.PNG"]
 
 
-window = tk.Tk()
-window.attributes('-fullscreen',True)
 
 
-rpsls = tk.PhotoImage(file=photos[0])
-rpsls = rpsls.subsample(1, 1)
-rpsls = tk.Label(window, image=rpsls)
-rpsls.place(relx=0.25, rely=0.25, anchor="center")
+def page(page_number):
+    window = tk.Tk()
+    # window.attributes('-fullscreen',True)
+    if page_number == 0:
+        rpsls = tk.PhotoImage(file=photos[0])
+        rpsls = rpsls.subsample(1, 1)
+        rpsls_label = tk.Label(window, image=rpsls)
+        rpsls_label.place(relx=0.25, rely=0.25, anchor="center")
+    if page_number == 1:
+        tic = tk.PhotoImage(file=photos[1])
+        tic = tic.subsample(1, 1)
+        tic_label = tk.Label(window, image=tic)
+        tic_label.place(relx=0.75, rely=0.25, anchor="center")
 
-window.mainloop()
+    window.mainloop()
 
 
 

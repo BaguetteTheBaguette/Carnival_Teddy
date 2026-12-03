@@ -1,13 +1,16 @@
 from rock_paper_scissors_lizard_spock import play_rpsls
-
+from screen_control import page
 
 def teddy():
+    
     player_select = ""
     print("running")
     player_select = input("press: r, y, g, b\n") # represents button color for now
+    page(0)
     if player_select == "r":
-         play_rpsls()
-         teddy()
+        page(1)
+        play_rpsls()
+        teddy()
     # if player_select == "y":
     #     print("y") #will eventually be code to play tictactoe
     # if player_select == "g":
