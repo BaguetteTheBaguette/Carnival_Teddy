@@ -9,6 +9,7 @@
 
 from gpiozero import Button
 
-button = Button(17)
-button.wait_for_press()
-print("The button was pressed!")
+
+blue_button = Button(17)
+blue_button.wait_for_press()
+print("The blue button was pressed!")
