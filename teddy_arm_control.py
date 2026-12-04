@@ -22,15 +22,20 @@
 #     left_arm.angle = min_cheer_height
 
 from gpiozero import AngularServo
+from time import sleep
 
 servo = AngularServo(18, min_angle=-90, max_angle=90)
 def cheer():
     servo.angle = -90
+    sleep(2)
     servo.angle = 90
+    sleep(2)
     servo.angle = -90
+    sleep(2)
     servo.angle = 90
+    sleep(2)
     servo.angle = -90
+    sleep(2)
     servo.angle = 90
-
-    
+    sleep(2)
 cheer()
