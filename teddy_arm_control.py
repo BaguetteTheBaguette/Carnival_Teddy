@@ -38,4 +38,4 @@ def cheer():
     sleep(2)
     servo.angle = 90
     sleep(2)
-cheer()
+    
