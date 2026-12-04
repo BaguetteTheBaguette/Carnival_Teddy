@@ -1,5 +1,5 @@
-from rock_paper_scissors_lizard_spock import play_rpsls
-from screen_control import page
+#from rock_paper_scissors_lizard_spock import play_rpsls
+#from screen_control import page
 from teddy_arm_control import cheer
 # def teddy():
 #     page(0)
