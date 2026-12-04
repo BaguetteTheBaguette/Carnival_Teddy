@@ -8,8 +8,55 @@
  #   pass
 
 from gpiozero import Button
-
+global a_button_pressed = 5
 
 blue_button = Button(17)
+yellow_button = Button()
+red_button = Button()
+green_button = Button()
+white_button = Button()
+
+
 blue_button.wait_for_press()
 print("The blue button was pressed!")
+
+
+button.when_pressed
+
+
+
+
+def yellow_button_pressed()
+    global a_button_pressed
+    a_button_pressed = 0
+
+def white_button_pressed()
+    global a_button_pressed
+    a_button_pressed = 1
+
+def red_button_pressed()
+    global a_button_pressed
+    a_button_pressed = 2
+
+def green_button_pressed():
+    global a_button_pressed
+    a_button_pressed = 3
+
+def blue_button_pressed():
+    global a_button_pressed
+    a_button_pressed = 4
+
+
+
+def wait_for_any_button()
+
+    global a_button_pressed
+        yellow_button.when_pressed = yellow_button_pressed 
+        white_button.when_pressed = white_button_pressed 
+        red_button.when_pressed = red_button_pressed 
+        green_button.when_pressed = green_button_pressed 
+        blue_button.when_pressed = blue_button_pressed 
+    while a_button_pressed == 5
+        pass
+    print(a_button_pressed)
+    return a_button_pressed
