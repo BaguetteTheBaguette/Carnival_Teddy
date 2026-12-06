@@ -24,7 +24,7 @@ def play_rpsls():
     #     print("please enter a valid key: r, p, s, l, or, v") # displays a message telling player to press a valid key, wont be a problem with buttons
     #     play_rpsls() # recalls function until player enters valid key, wont be a problem with buttons
     
-    else:
+    #else:
         player_move_index = wait_for_any_button # finds the integer corresponding to the key the player clicked
         result = results[player_move_index][teddy_move] # finds result of game based on player and teddy move
         print("Teddy Played " + options[teddy_move] + " & You Played " + options[player_move_index] + " So " + result ) # prints result
