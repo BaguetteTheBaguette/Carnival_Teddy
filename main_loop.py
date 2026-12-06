@@ -1,6 +1,6 @@
 from rock_paper_scissors_lizard_spock import play_rpsls
 #from screen_control import page
-#from teddy_arm_control import cheer
+from teddy_arm_control import cheer
 from button_control import wait_for_any_button
 # def teddy():
 #     page(0)

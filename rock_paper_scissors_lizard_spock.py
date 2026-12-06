@@ -1,6 +1,6 @@
 
 import random
-#from teddy_arm_control import cheer
+from teddy_arm_control import cheer
 from button_control import wait_for_any_button 
 
 options = ("Rock", "Paper", "Scissors", "Lizard", "Spock")
@@ -21,8 +21,8 @@ def play_rpsls():
     player_move_index = wait_for_any_button() # finds the integer corresponding to the key the player clicked
     result = results[player_move_index][teddy_move] # finds result of game based on player and teddy move
     print("Teddy Played " + options[teddy_move] + " & You Played " + options[player_move_index] + " So " + result ) # prints result
-    #if result == lose: # checks if player lost
-        #cheer() # calls cheer to move arms
+    if result == lose: # checks if player lost
+        cheer() # calls cheer to move arms
 
 
 
