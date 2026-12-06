@@ -21,3 +21,4 @@ from teddy_arm_control import cheer
 # teddy()
 
 cheer()       
+wait_for_any_button()
