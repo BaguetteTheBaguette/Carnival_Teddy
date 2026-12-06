@@ -57,7 +57,7 @@ def wait_for_any_button():
     red_button.when_pressed = red_button_pressed 
     green_button.when_pressed = green_button_pressed 
     blue_button.when_pressed = blue_button_pressed 
-    while a_button_pressed == 5
+    while a_button_pressed == 5:
         pass
     print(a_button_pressed)
     return a_button_pressed
