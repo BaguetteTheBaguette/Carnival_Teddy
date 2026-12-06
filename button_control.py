@@ -22,7 +22,6 @@ blue_button.wait_for_press()
 print("The blue button was pressed!")
 
 
-button.when_pressed
 
 
 
