@@ -7,10 +7,16 @@ from PIL import Image
 pygame.init()
 screen = pygame.display.set_mode((0, 0), pygame.FULLSCREEN)
 
-photos = ["rpsls_button.PNG", "red_button.PNG", "simon_button.PNG" "fourth_button.PNG", "rock_button.PNG", "paper_button.PNG"]
+photos = ["rpsls_button.PNG", "red_button.PNG", "simon_button.PNG", "fourth_game.PNG", "rock_button.PNG", "paper_button.PNG"]
 
-photo_one = pygame.image.load(photos[0]).convert_alpha()
-photo_one_rect = photo_one.get_rect()
+rpsls_button = pygame.image.load(photos[0]).convert_alpha()
+rpsls_button_rect = rpsls_button.get_rect()
+red__button_image = pygame.image.load(photos[1]).convert_alpha()
+red__button_rect = red__button_image.get_rect()
+green_button_image = pygame.image.load(photos[2]).convert_alpha()
+green_button_rect = green_button_image.get_rect()
+blue__button_image = pygame.image.load(photos[3]).convert_alpha()
+blue__button_rect = blue__button_image.get_rect()
 # def page(page_number):
 #     window = tk.Tk()
 #     # window.attributes('-fullscreen',True)
@@ -33,15 +39,23 @@ photo_one_rect = photo_one.get_rect()
 
 (width, height) = screen.get_size()
 quarter_one = (width/4, height/4)
-print(quarter_one)
+quarter_two = (.75 * width, height/4)
+quarter_three = (width/4, .75 * height)
+quarter_four = (.75* width, .75 * height)
+
 
 
 
 while True:
     screen.fill((255, 254, 195))
-    #screen.blit(photo_one, quarter_one)
-    photo_one_rect.center = quarter_one
-    screen.blit(photo_one, photo_one_rect)
+    rpsls_button_rect.center = quarter_one
+    screen.blit(rpsls_button, rpsls_button_rect)
+    red__button_rect.center = quarter_two
+    screen.blit(red__button_image, red__button_rect)
+    green_button_rect.center = quarter_three
+    screen.blit(green_button_image, green_button_rect)
+    blue__button_rect.center = quarter_four
+    screen.blit(blue__button_image, blue__button_rect)
     pygame.display.flip()
 
 
