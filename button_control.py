@@ -49,7 +49,7 @@ def blue_button_pressed():
 
 
 
-def wait_for_any_button()
+def wait_for_any_button():
 
     global a_button_pressed
         yellow_button.when_pressed = yellow_button_pressed 
