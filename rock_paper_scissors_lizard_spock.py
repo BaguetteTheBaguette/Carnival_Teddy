@@ -25,11 +25,11 @@ def play_rpsls():
     #     play_rpsls() # recalls function until player enters valid key, wont be a problem with buttons
     
     #else:
-        player_move_index = wait_for_any_button # finds the integer corresponding to the key the player clicked
-        result = results[player_move_index][teddy_move] # finds result of game based on player and teddy move
-        print("Teddy Played " + options[teddy_move] + " & You Played " + options[player_move_index] + " So " + result ) # prints result
-        if result == lose: # checks if player lost
-           print("reminder:cheer()") # calls cheer will matter more later
+    player_move_index = wait_for_any_button # finds the integer corresponding to the key the player clicked
+    result = results[player_move_index][teddy_move] # finds result of game based on player and teddy move
+    print("Teddy Played " + options[teddy_move] + " & You Played " + options[player_move_index] + " So " + result ) # prints result
+    if result == lose: # checks if player lost
+        print("reminder:cheer()") # calls cheer will matter more later
 
 
 
