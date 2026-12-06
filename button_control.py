@@ -12,10 +12,10 @@ global a_button_pressed
 a_button_pressed = 5
 
 blue_button = Button(17)
-yellow_button = Button()
-red_button = Button()
-green_button = Button()
-white_button = Button()
+# yellow_button = Button()
+# red_button = Button()
+# green_button = Button()
+# white_button = Button()
 
 
 blue_button.wait_for_press()
@@ -27,15 +27,15 @@ button.when_pressed
 
 
 
-def yellow_button_pressed()
+def yellow_button_pressed():
     global a_button_pressed
     a_button_pressed = 0
 
-def white_button_pressed()
+def white_button_pressed():
     global a_button_pressed
     a_button_pressed = 1
 
-def red_button_pressed()
+def red_button_pressed():
     global a_button_pressed
     a_button_pressed = 2
 
