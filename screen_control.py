@@ -3,11 +3,11 @@ from tkinter import *
 from tkinter import ttk
 import pygame
 
-from PIL import Image
+#from PIL import Image
 pygame.init()
 screen = pygame.display.set_mode((0, 0), pygame.FULLSCREEN)
 
-photos = ["rpsls_button.PNG", "red_button.PNG", "simon_button.PNG", "fourth_game.PNG", "rock_button.PNG", "paper_button.PNG"]
+photos = ["rpsls_button.PNG", "tic_tac_toe_button.PNG", "simon_button.PNG", "fourth_game.PNG", "rock_button.PNG", "paper_button.PNG"]
 
 rpsls_button = pygame.image.load(photos[0]).convert_alpha()
 rpsls_button_rect = rpsls_button.get_rect()
