@@ -8,7 +8,8 @@
  #   pass
 
 from gpiozero import Button
-global a_button_pressed = 5
+global a_button_pressed
+a_button_pressed = 5
 
 blue_button = Button(17)
 yellow_button = Button()
