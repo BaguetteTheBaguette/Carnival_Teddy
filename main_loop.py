@@ -21,5 +21,5 @@ from button_control import wait_for_any_button
         
 # teddy()
 
-cheer()       
+#cheer()       
 wait_for_any_button()
