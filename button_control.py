@@ -18,8 +18,6 @@ blue_button = Button(17)
 # white_button = Button()
 
 
-blue_button.wait_for_press()
-print("The blue button was pressed!")
 
 
 
