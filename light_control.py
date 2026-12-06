@@ -18,7 +18,7 @@ from time import sleep
 
 
 while True:
-  green_led.on()
+  yellow_led.on()
   sleep(1)
-  green_led.off()
+  yellow_led.off()
   sleep(1)
