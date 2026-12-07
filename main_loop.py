@@ -1,7 +1,7 @@
 from rock_paper_scissors_lizard_spock import play_rpsls
 import pygame
 from teddy_arm_control import cheer
-from button_control import wait_for_any_button check_for_any_button
+from button_control import wait_for_any_button, check_for_any_button
 import sys
 from time import sleep
 

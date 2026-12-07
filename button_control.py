@@ -61,11 +61,11 @@ def wait_for_any_button():
 
 def check_for_any_button():
 
-    global a_button_pressed
-    yellow_button.when_pressed = yellow_button_pressed 
-    white_button.when_pressed = white_button_pressed 
-    red_button.when_pressed = red_button_pressed 
-    green_button.when_pressed = green_button_pressed 
-    blue_button.when_pressed = blue_button_pressed 
+    a_button_pressed = 5
+    a_button_pressed = 0 if yellow_button.is_pressed
+    a_button_pressed = 1 if white_button.is_pressed
+    a_button_pressed = 2 if red_button.is_pressed
+    a_button_pressed = 3 if green_button.is_pressed
+    a_button_pressed = 4 if blue_button.is_pressed
 
     return a_button_pressed
