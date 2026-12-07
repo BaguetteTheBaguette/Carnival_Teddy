@@ -34,7 +34,7 @@ from screen_control import home_page # keep this here
 def teddy():
     next_game = 5
     timeout_counter = 0
-    while next_game == 5 and timeout_counter < 100:
+    while next_game == 5 and timeout_counter < 25:
         home_page(screen)
         next_game = check_for_any_button()
         if next_game == 0:
@@ -43,6 +43,7 @@ def teddy():
         sleep(0.01)
 
 if __name__ == "__main__":
+    button = wait_for_any_button()
     teddy()
     pygame.quit()
     sys.exit()
