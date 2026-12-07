@@ -58,3 +58,14 @@ def wait_for_any_button():
         pass
     #print(a_button_pressed)
     return a_button_pressed
+
+def check_for_any_button():
+
+    global a_button_pressed
+    yellow_button.when_pressed = yellow_button_pressed 
+    white_button.when_pressed = white_button_pressed 
+    red_button.when_pressed = red_button_pressed 
+    green_button.when_pressed = green_button_pressed 
+    blue_button.when_pressed = blue_button_pressed 
+
+    return a_button_pressed

@@ -2,6 +2,8 @@ from rock_paper_scissors_lizard_spock import play_rpsls
 import pygame
 from teddy_arm_control import cheer
 from button_control import wait_for_any_button
+import sys
+from time import sleep
 
 # def teddy():
 #     page(0)
@@ -29,22 +31,21 @@ screen = pygame.display.set_mode((0, 0), pygame.FULLSCREEN)
 
 from screen_control import home_page # keep this here
 
-
-
-next_game = 5
 def teddy():
-    home_page(screen)
-    next_game = wait_for_any_button()
-    if next_game == 0:
-        play_rpsls()
-    else:
-        print("not rpsls")
+    next_game = 5
+    timeout_counter = 0
+    while next_game == 5 and timeout_counter < 100:
+        home_page(screen)
+        next_game = check_for_any_button()
+        if next_game == 0:
+            play_rpsls()
+        timeout_counter += 1
+        sleep(0.01)
 
 if __name__ == "__main__":
     teddy()
-
-pygame.quit()
-sys.exit()
+    pygame.quit()
+    sys.exit()
 
 
 

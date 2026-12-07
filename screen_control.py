@@ -1,8 +1,4 @@
-
 import pygame
-
-pygame.init()
-
 
 photos = ["pictures/rpsls_button.PNG", "pictures/tic_tac_toe_button.PNG", "pictures/simon_button.PNG", "pictures/fourth_game.PNG", "pictures/rock_button.PNG", "pictures/paper_button.PNG"]
 
@@ -15,12 +11,7 @@ green_button_rect = green_button_image.get_rect()
 blue__button_image = pygame.image.load(photos[3]).convert_alpha()
 blue__button_rect = blue__button_image.get_rect()
 
-
-
-
-
 def home_page(screen):
-
     (width, height) = screen.get_size()
     quarter_one = (width/4, height/4)
     quarter_two = (.75 * width, height/4)
@@ -36,6 +27,8 @@ def home_page(screen):
     screen.blit(green_button_image, green_button_rect)
     blue__button_rect.center = quarter_four
     screen.blit(blue__button_image, blue__button_rect)
+
+    pygame.event.pump()
     pygame.display.flip()
 
 
