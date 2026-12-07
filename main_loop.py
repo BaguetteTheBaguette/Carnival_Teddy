@@ -37,6 +37,8 @@ def teddy():
     next_game = wait_for_any_button()
     if next_game == 0:
         play_rpsls()
+    else:
+        print("not rpsls")
 
 if __name__ == "__main__":
     while True:
