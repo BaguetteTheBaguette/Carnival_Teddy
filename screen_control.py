@@ -1,6 +1,7 @@
 
 import pygame
 
+pygame.init()
 
 
 photos = ["pictures/rpsls_button.PNG", "pictures/tic_tac_toe_button.PNG", "pictures/simon_button.PNG", "pictures/fourth_game.PNG", "pictures/rock_button.PNG", "pictures/paper_button.PNG"]
