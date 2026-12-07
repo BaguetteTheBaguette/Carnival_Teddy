@@ -7,7 +7,7 @@ import pygame
 pygame.init()
 screen = pygame.display.set_mode((0, 0), pygame.FULLSCREEN)
 
-photos = ["rpsls_button.PNG", "tic_tac_toe_button.PNG", "simon_button.PNG", "fourth_game.PNG", "rock_button.PNG", "paper_button.PNG"]
+photos = ["pictures/rpsls_button.PNG", "pictures/tic_tac_toe_button.PNG", "pictures/simon_button.PNG", "pictures/fourth_game.PNG", "pictures/rock_button.PNG", "pictures/paper_button.PNG"]
 
 rpsls_button = pygame.image.load(photos[0]).convert_alpha()
 rpsls_button_rect = rpsls_button.get_rect()
@@ -43,10 +43,11 @@ quarter_two = (.75 * width, height/4)
 quarter_three = (width/4, .75 * height)
 quarter_four = (.75* width, .75 * height)
 
+# page = 0
 
 
-
-while True:
+# while page == 0:
+def home_page():
     screen.fill((255, 254, 195))
     rpsls_button_rect.center = quarter_one
     screen.blit(rpsls_button, rpsls_button_rect)
@@ -57,6 +58,11 @@ while True:
     blue__button_rect.center = quarter_four
     screen.blit(blue__button_image, blue__button_rect)
     pygame.display.flip()
+
+home_page()
+
+while True:
+    pass
 
 
 
