@@ -38,7 +38,12 @@ def teddy():
     if next_game == 0:
         play_rpsls()
 
+if __name__ == "__main__":
+    while True:
+        teddy()
 
+pygame.quit()
+sys.exit()
 
 
 
