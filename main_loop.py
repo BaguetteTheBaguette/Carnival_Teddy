@@ -41,8 +41,7 @@ def teddy():
         print("not rpsls")
 
 if __name__ == "__main__":
-    while True:
-        teddy()
+    teddy()
 
 pygame.quit()
 sys.exit()
