@@ -1,6 +1,5 @@
 from rock_paper_scissors_lizard_spock import play_rpsls
 import pygame
-from screen_control import home_page
 #from screen_control import page
 from teddy_arm_control import cheer
 from button_control import wait_for_any_button
@@ -29,7 +28,7 @@ from screen_control import page
 pygame.init()
 screen = pygame.display.set_mode((0, 0), pygame.FULLSCREEN)
 
-
+from screen_control import home_page # keep this here
 
 
 
