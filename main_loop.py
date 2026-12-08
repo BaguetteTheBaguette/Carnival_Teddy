@@ -29,7 +29,7 @@ from time import sleep
 # pygame.init()
 # screen = pygame.display.set_mode((0, 0), pygame.FULLSCREEN)
 
-from screen_control import home_page # keep this here
+#from screen_control import home_page # keep this here
 
 # def teddy():
 #     next_game = 5
