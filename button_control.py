@@ -58,3 +58,13 @@ def wait_for_any_button():
         pass
     #print(a_button_pressed)
     return a_button_pressed
+
+def check_for_any_button():
+
+    a_button_pressed = 0 if yellow_button.is_pressed else 5
+    a_button_pressed = 1 if white_button.is_pressed else 5
+    a_button_pressed = 2 if red_button.is_pressed else 5
+    a_button_pressed = 3 if green_button.is_pressed else 5
+    a_button_pressed = 4 if blue_button.is_pressed else 5
+
+    return a_button_pressed

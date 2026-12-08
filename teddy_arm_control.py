@@ -24,8 +24,9 @@
 from gpiozero import AngularServo
 from time import sleep
 time_delay = .5
-servo = AngularServo(18, min_angle=-90, max_angle=90)
 def cheer():
+    servo = AngularServo(18, min_angle=-90, max_angle=90)
+
     servo.angle = -90
     sleep(time_delay)
     servo.angle = 90
