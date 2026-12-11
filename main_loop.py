@@ -2,9 +2,31 @@
 import pygame
 from teddy_arm_control import cheer
 from button_control import white_button_pressed, yellow_button_pressed, red_button_pressed, green_button_pressed, blue_button_pressed
-#from button_control import wait_for_any_button, check_for_any_button
 #import sys
 #from time import sleep
+
+from gpiozero import Button
+global a_button_pressed
+a_button_pressed = 5
+
+blue_button = Button(17)
+yellow_button = Button(27)
+red_button = Button(22)
+green_button = Button(23)
+white_button = Button(24)
+
+
+
+yellow_pressed = pygame.USEREVENT + 1 
+white_pressed = pygame.USEREVENT + 2 
+red_pressed = pygame.USEREVENT + 3 
+green_pressed = pygame.USEREVENT + 4 
+blue_pressed = pygame.USEREVENT + 5 
+any_pressed = pygame.USEREVENT + 6
+
+
+
+
 state = 0
 pygame.display.init()
 #size = [()]
