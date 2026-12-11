@@ -60,48 +60,49 @@ paper_button_image = pygame.image.load(photos[5]).convert_alpha()
 paper_button_rect = paper_button_image.get_rect()
 
 result_rpsls = []
-for event in pygame.event.get():
-    if state == 0:
-        screen.fill((255, 254, 195))
-        rpsls_button_rect.center = quarter_one
-        screen.blit(rpsls_button, rpsls_button_rect)
-        red_button_rect.center = quarter_two
-        screen.blit(red_button_image, red_button_rect)
-        green_button_rect.center = quarter_three
-        screen.blit(green_button_image, green_button_rect)
-        blue_button_rect.center = quarter_four
-        screen.blit(blue_button_image, blue_button_rect)
+while True:
+    for event in pygame.event.get():
+        if state == 0:
+            screen.fill((255, 254, 195))
+            rpsls_button_rect.center = quarter_one
+            screen.blit(rpsls_button, rpsls_button_rect)
+            red_button_rect.center = quarter_two
+            screen.blit(red_button_image, red_button_rect)
+            green_button_rect.center = quarter_three
+            screen.blit(green_button_image, green_button_rect)
+            blue_button_rect.center = quarter_four
+            screen.blit(blue_button_image, blue_button_rect)
 
-        pygame.display.flip()
+            pygame.display.flip()
 
-        
-        if event.type == yellow_pressed:
-            if state == 0:
-                state = 1
-                result_rpsls = []
-                teddy_move = random.randint(0,4) # picks random number for teddy's move
+            
+            if event.type == yellow_pressed:
+                if state == 0:
+                    state = 1
+                    result_rpsls = []
+                    teddy_move = random.randint(0,4) # picks random number for teddy's move
 
-                screen.fill((255, 254, 195))
-                rock_button_rect.center = quarter_one
-                screen.blit(rock_button_image, rock_button_rect)
-                paper_button_rect.center = quarter_two
-                screen.blit(paper_button_image, paper_button_rect)
-                pygame.display.flip()
+                    screen.fill((255, 254, 195))
+                    rock_button_rect.center = quarter_one
+                    screen.blit(rock_button_image, rock_button_rect)
+                    paper_button_rect.center = quarter_two
+                    screen.blit(paper_button_image, paper_button_rect)
+                    pygame.display.flip()
 
-                continue
-            if state == 1:
-                player_move_index = 0
-                result = results[player_move_index][teddy_move] # finds result of game based on player and teddy move
-                #print("Teddy Played " + options[teddy_move] + " & You Played " + options[player_move_index] + " So " + result ) # prints result
-                if result == lose: # checks if player lost
-                    state = 2
-                    cheer()  # calls cheer to move arms
-                    result_rpsls = [player_move_index, teddy_move]
                     continue
-                else:
-                    state = 3    
-                    result_rpsls = [player_move_index, teddy_move]
-                    continue
+                if state == 1:
+                    player_move_index = 0
+                    result = results[player_move_index][teddy_move] # finds result of game based on player and teddy move
+                    #print("Teddy Played " + options[teddy_move] + " & You Played " + options[player_move_index] + " So " + result ) # prints result
+                    if result == lose: # checks if player lost
+                        state = 2
+                        cheer()  # calls cheer to move arms
+                        result_rpsls = [player_move_index, teddy_move]
+                        continue
+                    else:
+                        state = 3    
+                        result_rpsls = [player_move_index, teddy_move]
+                        continue
 
 
                 if event.type == white_pressed:
