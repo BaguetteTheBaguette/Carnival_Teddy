@@ -9,11 +9,11 @@ from gpiozero import Button
 global a_button_pressed
 a_button_pressed = 5
 
-blue_button = Button(17)
-yellow_button = Button(27)
-red_button = Button(22)
-green_button = Button(23)
-white_button = Button(24)
+# blue_button = Button(17)
+# yellow_button = Button(27)
+# red_button = Button(22)
+# green_button = Button(23)
+# white_button = Button(24)
 
 
 
