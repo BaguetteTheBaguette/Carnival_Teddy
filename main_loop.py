@@ -61,8 +61,7 @@ paper_button_rect = paper_button_image.get_rect()
 
 result_rpsls = []
 while True:
-    for event in pygame.event.get():
-        if state == 0:
+     if state == 0:
             screen.fill((255, 254, 195))
             rpsls_button_rect.center = quarter_one
             screen.blit(rpsls_button, rpsls_button_rect)
@@ -74,6 +73,8 @@ while True:
             screen.blit(blue_button_image, blue_button_rect)
 
             pygame.display.flip()
+    for event in pygame.event.get():
+       
 
         
         if event.type == yellow_pressed:
