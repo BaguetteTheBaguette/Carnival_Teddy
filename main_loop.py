@@ -85,6 +85,7 @@ while True:
                 screen.blit(rock_button_image, rock_button_rect)
                 paper_button_image.center = quarter_two
                 screen.blit(paper_button_image, paper_button_image)
+                pygame.display.flip()
 
                 continue
             if state == 1:
