@@ -41,12 +41,12 @@ while True:
         screen.fill((255, 254, 195))
         rpsls_button_rect.center = quarter_one
         screen.blit(rpsls_button, rpsls_button_rect)
-        red__button_rect.center = quarter_two
-        screen.blit(red__button_image, red__button_rect)
+        red_button_rect.center = quarter_two
+        screen.blit(red_button_image, red_button_rect)
         green_button_rect.center = quarter_three
         screen.blit(green_button_image, green_button_rect)
-        blue__button_rect.center = quarter_four
-        screen.blit(blue__button_image, blue__button_rect)
+        blue_button_rect.center = quarter_four
+        screen.blit(blue_button_image, blue_button_rect)
 
         pygame.display.flip()
 
