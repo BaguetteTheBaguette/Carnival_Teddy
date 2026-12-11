@@ -25,7 +25,42 @@ green_pressed = pygame.USEREVENT + 4
 blue_pressed = pygame.USEREVENT + 5 
 any_pressed = pygame.USEREVENT + 6
 
+def yellow_button_pressed():
+    global a_button_pressed
+    a_button_pressed = 0
+    ADD_yellow = pygame.event.Event(yellow_pressed)
+    pygame.event.post(ADD_yellow)
 
+
+
+def white_button_pressed():
+    global a_button_pressed
+    a_button_pressed = 1
+    ADD_white = pygame.event.Event(white_pressed)
+    pygame.event.post(ADD_white)
+    
+
+
+def red_button_pressed():
+    global a_button_pressed
+    a_button_pressed = 2
+    ADD_red = pygame.event.Event(red_pressed)
+    pygame.event.post(ADD_red)
+
+def green_button_pressed():
+    global a_button_pressed
+    a_button_pressed = 3
+    ADD_green = pygame.event.Event(green_pressed)
+    pygame.event.post(ADD_green)
+
+
+
+def blue_button_pressed():
+    global a_button_pressed
+    a_button_pressed = 4
+    ADD_blue = pygame.event.Event(blue_pressed)
+    pygame.event.post(ADD_blue)
+    
 
 
 state = 0
