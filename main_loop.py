@@ -25,6 +25,13 @@ green_pressed = pygame.USEREVENT + 4
 blue_pressed = pygame.USEREVENT + 5 
 any_pressed = pygame.USEREVENT + 6
 
+yellow_button.when_pressed = yellow_button_pressed 
+white_button.when_pressed = white_button_pressed 
+red_button.when_pressed = red_button_pressed 
+green_button.when_pressed = green_button_pressed 
+blue_button.when_pressed = blue_button_pressed 
+
+
 def yellow_button_pressed():
     global a_button_pressed
     a_button_pressed = 0
