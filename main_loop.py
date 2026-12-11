@@ -61,18 +61,18 @@ paper_button_rect = paper_button_image.get_rect()
 
 result_rpsls = []
 while True:
-     if state == 0:
-            screen.fill((255, 254, 195))
-            rpsls_button_rect.center = quarter_one
-            screen.blit(rpsls_button, rpsls_button_rect)
-            red_button_rect.center = quarter_two
-            screen.blit(red_button_image, red_button_rect)
-            green_button_rect.center = quarter_three
-            screen.blit(green_button_image, green_button_rect)
-            blue_button_rect.center = quarter_four
-            screen.blit(blue_button_image, blue_button_rect)
+    if state == 0:
+        screen.fill((255, 254, 195))
+        rpsls_button_rect.center = quarter_one
+        screen.blit(rpsls_button, rpsls_button_rect)
+        red_button_rect.center = quarter_two
+        screen.blit(red_button_image, red_button_rect)
+        green_button_rect.center = quarter_three
+        screen.blit(green_button_image, green_button_rect)
+        blue_button_rect.center = quarter_four
+        screen.blit(blue_button_image, blue_button_rect)
 
-            pygame.display.flip()
+        pygame.display.flip()
     for event in pygame.event.get():
        
 
