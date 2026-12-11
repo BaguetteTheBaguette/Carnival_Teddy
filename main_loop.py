@@ -75,25 +75,41 @@ while True:
 
             pygame.display.flip()
 
-            
-            if event.type == yellow_pressed:
-                if state == 0:
-                    state = 1
-                    result_rpsls = []
-                    teddy_move = random.randint(0,4) # picks random number for teddy's move
+        
+        if event.type == yellow_pressed:
+            if state == 0:
+                state = 1
+                result_rpsls = []
+                teddy_move = random.randint(0,4) # picks random number for teddy's move
 
-                    screen.fill((255, 254, 195))
-                    rock_button_rect.center = quarter_one
-                    screen.blit(rock_button_image, rock_button_rect)
-                    paper_button_rect.center = quarter_two
-                    screen.blit(paper_button_image, paper_button_rect)
-                    pygame.display.flip()
+                screen.fill((255, 254, 195))
+                rock_button_rect.center = quarter_one
+                screen.blit(rock_button_image, rock_button_rect)
+                paper_button_rect.center = quarter_two
+                screen.blit(paper_button_image, paper_button_rect)
+                pygame.display.flip()
 
+                continue
+            if state == 1:
+                player_move_index = 0
+                result = results[player_move_index][teddy_move] # finds result of game based on player and teddy move
+                #print("Teddy Played " + options[teddy_move] + " & You Played " + options[player_move_index] + " So " + result ) # prints result
+                if result == lose: # checks if player lost
+                    state = 2
+                    cheer()  # calls cheer to move arms
+                    result_rpsls = [player_move_index, teddy_move]
                     continue
+                else:
+                    state = 3    
+                    result_rpsls = [player_move_index, teddy_move]
+                    continue
+
+
+            if event.type == white_pressed:
                 if state == 1:
                     player_move_index = 0
                     result = results[player_move_index][teddy_move] # finds result of game based on player and teddy move
-                    #print("Teddy Played " + options[teddy_move] + " & You Played " + options[player_move_index] + " So " + result ) # prints result
+                        #print("Teddy Played " + options[teddy_move] + " & You Played " + options[player_move_index] + " So " + result ) # prints result
                     if result == lose: # checks if player lost
                         state = 2
                         cheer()  # calls cheer to move arms
@@ -105,73 +121,57 @@ while True:
                         continue
 
 
-                if event.type == white_pressed:
-                    if state == 1:
-                        player_move_index = 0
-                        result = results[player_move_index][teddy_move] # finds result of game based on player and teddy move
-                            #print("Teddy Played " + options[teddy_move] + " & You Played " + options[player_move_index] + " So " + result ) # prints result
-                        if result == lose: # checks if player lost
-                            state = 2
-                            cheer()  # calls cheer to move arms
-                            result_rpsls = [player_move_index, teddy_move]
-                            continue
-                        else:
-                            state = 3    
-                            result_rpsls = [player_move_index, teddy_move]
-                            continue
 
 
-
-
-                if event.type == red_pressed:
-                    if state == 1:
-                        player_move_index = 0
-                        result = results[player_move_index][teddy_move] # finds result of game based on player and teddy move
-                            #print("Teddy Played " + options[teddy_move] + " & You Played " + options[player_move_index] + " So " + result ) # prints result
-                        if result == lose: # checks if player lost
-                            state = 2
-                            cheer()  # calls cheer to move arms
-                            result_rpsls = [player_move_index, teddy_move]
-                            continue
-                        else:
-                            state = 3    
-                            result_rpsls = [player_move_index, teddy_move]
-                            continue
+            if event.type == red_pressed:
+                if state == 1:
+                    player_move_index = 0
+                    result = results[player_move_index][teddy_move] # finds result of game based on player and teddy move
+                        #print("Teddy Played " + options[teddy_move] + " & You Played " + options[player_move_index] + " So " + result ) # prints result
+                    if result == lose: # checks if player lost
+                        state = 2
+                        cheer()  # calls cheer to move arms
+                        result_rpsls = [player_move_index, teddy_move]
+                        continue
+                    else:
+                        state = 3    
+                        result_rpsls = [player_move_index, teddy_move]
+                        continue
 
 
 
 
 
-                        
-                if event.type == green_pressed:
-                    if state == 1:
-                        player_move_index = 0
-                        result = results[player_move_index][teddy_move] # finds result of game based on player and teddy move
-                            #print("Teddy Played " + options[teddy_move] + " & You Played " + options[player_move_index] + " So " + result ) # prints result
-                        if result == lose: # checks if player lost
-                            state = 2
-                            cheer()  # calls cheer to move arms
-                            result_rpsls = [player_move_index, teddy_move]
-                            continue
-                        else:
-                            state = 3    
-                            result_rpsls = [player_move_index, teddy_move]
-                            continue
+                    
+            if event.type == green_pressed:
+                if state == 1:
+                    player_move_index = 0
+                    result = results[player_move_index][teddy_move] # finds result of game based on player and teddy move
+                        #print("Teddy Played " + options[teddy_move] + " & You Played " + options[player_move_index] + " So " + result ) # prints result
+                    if result == lose: # checks if player lost
+                        state = 2
+                        cheer()  # calls cheer to move arms
+                        result_rpsls = [player_move_index, teddy_move]
+                        continue
+                    else:
+                        state = 3    
+                        result_rpsls = [player_move_index, teddy_move]
+                        continue
 
 
 
-                if event.type == blue_pressed:
-                    if state == 1:
-                        player_move_index = 0
-                        result = results[player_move_index][teddy_move] # finds result of game based on player and teddy move
-                            #print("Teddy Played " + options[teddy_move] + " & You Played " + options[player_move_index] + " So " + result ) # prints result
-                        if result == lose: # checks if player lost
-                            state = 2
-                            cheer()  # calls cheer to move arms
-                            result_rpsls = [player_move_index, teddy_move]
-                            continue
-                        else:
-                            state = 3    
-                            result_rpsls = [player_move_index, teddy_move]
-                            continue
-            
+            if event.type == blue_pressed:
+                if state == 1:
+                    player_move_index = 0
+                    result = results[player_move_index][teddy_move] # finds result of game based on player and teddy move
+                        #print("Teddy Played " + options[teddy_move] + " & You Played " + options[player_move_index] + " So " + result ) # prints result
+                    if result == lose: # checks if player lost
+                        state = 2
+                        cheer()  # calls cheer to move arms
+                        result_rpsls = [player_move_index, teddy_move]
+                        continue
+                    else:
+                        state = 3    
+                        result_rpsls = [player_move_index, teddy_move]
+                        continue
+        
