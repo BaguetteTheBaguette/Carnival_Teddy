@@ -32,7 +32,7 @@ paper_button_rect = paper_button_image.get_rect()
 
 result_rpsls = []
 while True:
-    if state == 0
+    if state == 0:
         screen.fill((255, 254, 195))
         rpsls_button_rect.center = quarter_one
         screen.blit(rpsls_button, rpsls_button_rect)
@@ -46,7 +46,7 @@ while True:
         pygame.display.flip()
 
         
-        if event == yellow_pressed
+        if event == yellow_pressed:
             if state == 0:
                 state = 1
                 result_rpsls = []
@@ -60,7 +60,7 @@ while True:
 
                 continue
             if state == 1:
-                player_move_index = 0
+                player_move_index = 0:
                     result = results[player_move_index][teddy_move] # finds result of game based on player and teddy move
                     #print("Teddy Played " + options[teddy_move] + " & You Played " + options[player_move_index] + " So " + result ) # prints result
                     if result == lose: # checks if player lost
@@ -76,7 +76,7 @@ while True:
 
                 if event == white_pressed:
                     if state == 1:
-                        player_move_index = 0
+                        player_move_index = 0:
                         result = results[player_move_index][teddy_move] # finds result of game based on player and teddy move
                             #print("Teddy Played " + options[teddy_move] + " & You Played " + options[player_move_index] + " So " + result ) # prints result
                         if result == lose: # checks if player lost
