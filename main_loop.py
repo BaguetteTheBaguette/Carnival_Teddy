@@ -8,8 +8,8 @@ state = 0
 pygame.display.init()
 size = []
 size = pygame.display.get_desktop_sizes()
-size[0] = width
-size[1] = height
+width = size[0]
+height = size[1]
 quarter_one = (width/4, height/4)
 quarter_two = (.75 * width, height/4)
 quarter_three = (width/4, .75 * height)
