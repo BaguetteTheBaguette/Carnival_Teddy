@@ -1,53 +1,146 @@
-from rock_paper_scissors_lizard_spock import play_rpsls
-#import pygame
-#from teddy_arm_control import cheer
-from button_control import wait_for_any_button, check_for_any_button
+#from rock_paper_scissors_lizard_spock import play_rpsls
+import pygame
+from teddy_arm_control import cheer
+#from button_control import wait_for_any_button, check_for_any_button
 #import sys
 #from time import sleep
+state = 0
+(width, height) = screen.get_size()
+quarter_one = (width/4, height/4)
+quarter_two = (.75 * width, height/4)
+quarter_three = (width/4, .75 * height)
+quarter_four = (.75* width, .75 * height)
 
-# def teddy():
-#     page(0)
-#     player_select = ""
-#     print("running")
-#     player_select = input("press: r, y, g, b\n") # represents button color for now
-#     if player_select == "r":
-#         page(1)
-#         play_rpsls()
-#         teddy()
-#     # if player_select == "y":
-#     #     print("y") #will eventually be code to play tictactoe
-#     # if player_select == "g":
-#     #     print("g") #pass #will eventually be code to play simon says
-#     # if player_select == "b":
-#     #     print("b") #pass #will eventually be code to play fourth game
+
+photos = ["pictures/rpsls_button.PNG", "pictures/tic_tac_toe_button.PNG", "pictures/simon_button.PNG", "pictures/fourth_game.PNG", "pictures/rock_button.PNG", "pictures/paper_button.PNG"]
+
+#home screen buttons
+rpsls_button = pygame.image.load(photos[0]).convert_alpha()
+rpsls_button_rect = rpsls_button.get_rect()
+red_button_image = pygame.image.load(photos[1]).convert_alpha()
+red_button_rect = red_button_image.get_rect()
+green_button_image = pygame.image.load(photos[2]).convert_alpha()
+green_button_rect = green_button_image.get_rect()
+blue_button_image = pygame.image.load(photos[3]).convert_alpha()
+blue_button_rect = blue_button_image.get_rect()
+
+#rpsls buttons
+rock_button_image = pygame.image.load(photos[4]).convert_alpha()
+rock_button_rect = rock_button_image.get_rect()
+paper_button_image = pygame.image.load(photos[5]).convert_alpha()
+paper_button_rect = paper_button_image.get_rect()
+
+result_rpsls = []
+while True
+    if state == 0
+        screen.fill((255, 254, 195))
+        rpsls_button_rect.center = quarter_one
+        screen.blit(rpsls_button, rpsls_button_rect)
+        red__button_rect.center = quarter_two
+        screen.blit(red__button_image, red__button_rect)
+        green_button_rect.center = quarter_three
+        screen.blit(green_button_image, green_button_rect)
+        blue__button_rect.center = quarter_four
+        screen.blit(blue__button_image, blue__button_rect)
+
+        pygame.display.flip()
+
         
-        
-# teddy()
+        if event == yellow_pressed
+            if state == 0:
+                state = 1
+                result_rpsls = []
+                teddy_move = random.randint(0,4) # picks random number for teddy's move
 
-#cheer()       
-#wait_for_any_button()
-# pygame.init()
-# screen = pygame.display.set_mode((0, 0), pygame.FULLSCREEN)
+                screen.fill((255, 254, 195))
+                rock_button_rect.center = quarter_one
+                screen.blit(rock_button_image, rock_button_rect)
+                paper_button_image.center = quarter_two
+                screen.blit(paper_button_image, paper_button_image)
 
-#from screen_control import home_page # keep this here
-
-# def teddy():
-#     next_game = 5
-#     timeout_counter = 0
-#     while next_game == 5 and timeout_counter < 25:
-#         home_page(screen)
-#         next_game = check_for_any_button()
-#         if next_game == 0:
-#             play_rpsls()
-#         timeout_counter += 1
-#         sleep(0.01)
-
-# if __name__ == "__main__":
-#     button = wait_for_any_button()
-#     teddy()
-#     pygame.quit()
-#     sys.exit()
-
-play_rpsls()
+                continue
+            if state == 1:
+                player_move_index = 0
+                    result = results[player_move_index][teddy_move] # finds result of game based on player and teddy move
+                    #print("Teddy Played " + options[teddy_move] + " & You Played " + options[player_move_index] + " So " + result ) # prints result
+                    if result == lose: # checks if player lost
+                        state = 2
+                        cheer()  # calls cheer to move arms
+                        result_rpsls = [player_move_index, teddy_move]
+                        continue
+                    else:
+                        state = 3    
+                        result_rpsls = [player_move_index, teddy_move]
+                        continue
 
 
+                if event == white_pressed:
+                    if state == 1:
+                        player_move_index = 0
+                        result = results[player_move_index][teddy_move] # finds result of game based on player and teddy move
+                            #print("Teddy Played " + options[teddy_move] + " & You Played " + options[player_move_index] + " So " + result ) # prints result
+                        if result == lose: # checks if player lost
+                            state = 2
+                            cheer()  # calls cheer to move arms
+                            result_rpsls = [player_move_index, teddy_move]
+                            continue
+                        else:
+                            state = 3    
+                            result_rpsls = [player_move_index, teddy_move]
+                            continue
+
+
+
+
+                if event == red_pressed:
+                    if state == 1:
+                        player_move_index = 0
+                        result = results[player_move_index][teddy_move] # finds result of game based on player and teddy move
+                            #print("Teddy Played " + options[teddy_move] + " & You Played " + options[player_move_index] + " So " + result ) # prints result
+                        if result == lose: # checks if player lost
+                            state = 2
+                            cheer()  # calls cheer to move arms
+                            result_rpsls = [player_move_index, teddy_move]
+                            continue
+                        else:
+                            state = 3    
+                            result_rpsls = [player_move_index, teddy_move]
+                            continue
+
+
+
+
+
+                        
+                if event == green_pressed:
+                    if state == 1:
+                        player_move_index = 0
+                        result = results[player_move_index][teddy_move] # finds result of game based on player and teddy move
+                            #print("Teddy Played " + options[teddy_move] + " & You Played " + options[player_move_index] + " So " + result ) # prints result
+                        if result == lose: # checks if player lost
+                            state = 2
+                            cheer()  # calls cheer to move arms
+                            result_rpsls = [player_move_index, teddy_move]
+                            continue
+                        else:
+                            state = 3    
+                            result_rpsls = [player_move_index, teddy_move]
+                            continue
+
+
+
+                if event == blue_pressed:
+                    if state == 1:
+                        player_move_index = 0
+                        result = results[player_move_index][teddy_move] # finds result of game based on player and teddy move
+                            #print("Teddy Played " + options[teddy_move] + " & You Played " + options[player_move_index] + " So " + result ) # prints result
+                        if result == lose: # checks if player lost
+                            state = 2
+                            cheer()  # calls cheer to move arms
+                            result_rpsls = [player_move_index, teddy_move]
+                            continue
+                        else:
+                            state = 3    
+                            result_rpsls = [player_move_index, teddy_move]
+                            continue
+            

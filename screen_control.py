@@ -12,11 +12,7 @@ blue__button_image = pygame.image.load(photos[3]).convert_alpha()
 blue__button_rect = blue__button_image.get_rect()
 
 def home_page(screen):
-    (width, height) = screen.get_size()
-    quarter_one = (width/4, height/4)
-    quarter_two = (.75 * width, height/4)
-    quarter_three = (width/4, .75 * height)
-    quarter_four = (.75* width, .75 * height)
+
 
     screen.fill((255, 254, 195))
     rpsls_button_rect.center = quarter_one
@@ -28,7 +24,6 @@ def home_page(screen):
     blue__button_rect.center = quarter_four
     screen.blit(blue__button_image, blue__button_rect)
 
-    pygame.event.pump()
     pygame.display.flip()
 
 
