@@ -74,7 +74,7 @@ while True:
         pygame.display.flip()
 
         
-        if event == yellow_pressed:
+        if event == pygame.USEREVENT:
             if state == 0:
                 state = 1
                 result_rpsls = []
