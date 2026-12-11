@@ -4,7 +4,7 @@ from teddy_arm_control import cheer
 from button_control import white_button_pressed, yellow_button_pressed, red_button_pressed, green_button_pressed, blue_button_pressed
 #import sys
 #from time import sleep
-
+import random
 from gpiozero import Button
 global a_button_pressed
 a_button_pressed = 5
@@ -14,6 +14,7 @@ a_button_pressed = 5
 # red_button = Button(22)
 # green_button = Button(23)
 # white_button = Button(24)
+pygame.init()
 
 
 
@@ -74,7 +75,7 @@ while True:
         pygame.display.flip()
 
         
-        if pygame.USEREVENT == yellow_pressed:
+        if event.type == yellow_pressed:
             if state == 0:
                 state = 1
                 result_rpsls = []
@@ -83,8 +84,8 @@ while True:
                 screen.fill((255, 254, 195))
                 rock_button_rect.center = quarter_one
                 screen.blit(rock_button_image, rock_button_rect)
-                paper_button_image.center = quarter_two
-                screen.blit(paper_button_image, paper_button_image)
+                paper_button_rect.center = quarter_two
+                screen.blit(paper_button_image, paper_button_rect)
                 pygame.display.flip()
 
                 continue
@@ -103,7 +104,7 @@ while True:
                     continue
 
 
-                if event == white_pressed:
+                if event.type == white_pressed:
                     if state == 1:
                         player_move_index = 0
                         result = results[player_move_index][teddy_move] # finds result of game based on player and teddy move
@@ -121,7 +122,7 @@ while True:
 
 
 
-                if event == red_pressed:
+                if event.type == red_pressed:
                     if state == 1:
                         player_move_index = 0
                         result = results[player_move_index][teddy_move] # finds result of game based on player and teddy move
@@ -141,7 +142,7 @@ while True:
 
 
                         
-                if event == green_pressed:
+                if event.type == green_pressed:
                     if state == 1:
                         player_move_index = 0
                         result = results[player_move_index][teddy_move] # finds result of game based on player and teddy move
@@ -158,7 +159,7 @@ while True:
 
 
 
-                if event == blue_pressed:
+                if event.type == blue_pressed:
                     if state == 1:
                         player_move_index = 0
                         result = results[player_move_index][teddy_move] # finds result of game based on player and teddy move
