@@ -16,6 +16,17 @@ green_button = Button(23)
 white_button = Button(24)
 pygame.init()
 
+options = ("Rock", "Paper", "Scissors", "Lizard", "Spock")
+tie_ = "You & Teddy Tie" # _ added so variables have same characters
+lose = "Teddy Wins"
+win_ = "You Win!"
+results = (
+(tie_, lose, win_, win_, lose, "Rock"),
+(win_, tie_, lose, lose, win_, "Paper"),
+(lose, win_, tie_, win_, lose, "Scissors"),
+(lose, win_, lose, tie_, win_, "Lizard"),
+(win_, lose, win_, lose, tie_, "Spock")
+)
 
 
 yellow_pressed = pygame.USEREVENT + 1 
