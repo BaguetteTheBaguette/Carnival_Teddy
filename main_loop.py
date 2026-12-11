@@ -6,10 +6,10 @@ from teddy_arm_control import cheer
 #from time import sleep
 state = 0
 pygame.display.init()
-size = []
-size = pygame.display.get_desktop_sizes()
-width = size[0]
-height = size[1]
+#size = [()]
+[(width,height)] = pygame.display.get_desktop_sizes()
+#width = size[0]
+#height = size[1]
 quarter_one = (width/4, height/4)
 quarter_two = (.75 * width, height/4)
 quarter_three = (width/4, .75 * height)
