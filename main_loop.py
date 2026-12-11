@@ -31,7 +31,7 @@ paper_button_image = pygame.image.load(photos[5]).convert_alpha()
 paper_button_rect = paper_button_image.get_rect()
 
 result_rpsls = []
-while True
+while True:
     if state == 0
         screen.fill((255, 254, 195))
         rpsls_button_rect.center = quarter_one
