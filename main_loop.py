@@ -60,23 +60,23 @@ while True:
 
                 continue
             if state == 1:
-                player_move_index = 0:
-                    result = results[player_move_index][teddy_move] # finds result of game based on player and teddy move
-                    #print("Teddy Played " + options[teddy_move] + " & You Played " + options[player_move_index] + " So " + result ) # prints result
-                    if result == lose: # checks if player lost
-                        state = 2
-                        cheer()  # calls cheer to move arms
-                        result_rpsls = [player_move_index, teddy_move]
-                        continue
-                    else:
-                        state = 3    
-                        result_rpsls = [player_move_index, teddy_move]
-                        continue
+                player_move_index = 0
+                result = results[player_move_index][teddy_move] # finds result of game based on player and teddy move
+                #print("Teddy Played " + options[teddy_move] + " & You Played " + options[player_move_index] + " So " + result ) # prints result
+                if result == lose: # checks if player lost
+                    state = 2
+                    cheer()  # calls cheer to move arms
+                    result_rpsls = [player_move_index, teddy_move]
+                    continue
+                else:
+                    state = 3    
+                    result_rpsls = [player_move_index, teddy_move]
+                    continue
 
 
                 if event == white_pressed:
                     if state == 1:
-                        player_move_index = 0:
+                        player_move_index = 0
                         result = results[player_move_index][teddy_move] # finds result of game based on player and teddy move
                             #print("Teddy Played " + options[teddy_move] + " & You Played " + options[player_move_index] + " So " + result ) # prints result
                         if result == lose: # checks if player lost
