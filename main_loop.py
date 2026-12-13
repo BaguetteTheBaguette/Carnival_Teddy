@@ -187,7 +187,8 @@ while True:
                     pygame.event.clear()
                     time.sleep(1)
                     state = 2
-
+                    time.sleep(3)
+                    state = 0
                     continue
                 else:
                     result_rpsls = [player_move_index, teddy_move]
@@ -203,7 +204,10 @@ while True:
                     pygame.display.flip()
                     pygame.event.clear()
                     time.sleep(1)
-                    state = 3    
+                    
+                    state = 3
+                    time.sleep(3)
+                    state = 0    
 
                     continue
 
@@ -230,6 +234,8 @@ while True:
                     pygame.event.clear()
                     time.sleep(1)
                     state = 2
+                    time.sleep(3)
+                    state = 0
 
                     continue
                 else:
@@ -246,7 +252,9 @@ while True:
                     pygame.display.flip()
                     pygame.event.clear()
                     time.sleep(1)
-                    state = 3    
+                    state = 3
+                    time.sleep(3)
+                    state = 0    
 
                     continue
 
@@ -275,6 +283,8 @@ while True:
                     pygame.event.clear()
                     time.sleep(1)
                     state = 2
+                    time.sleep(3)
+                    state = 0
 
                     continue
                 else:
@@ -291,7 +301,9 @@ while True:
                     pygame.display.flip()
                     pygame.event.clear()
                     time.sleep(1)
-                    state = 3    
+                    state = 3
+                    time.sleep(3)
+                    state = 0    
 
                     continue
 
@@ -322,6 +334,8 @@ while True:
                     pygame.event.clear()
                     time.sleep(1)
                     state = 2
+                    time.sleep(3)
+                    state = 0
 
                     continue
                 else:
@@ -338,7 +352,9 @@ while True:
                     pygame.display.flip()
                     pygame.event.clear()
                     time.sleep(1)
-                    state = 3    
+                    state = 3
+                    time.sleep(3)
+                    state = 0    
 
                     continue
 
@@ -365,6 +381,8 @@ while True:
                     pygame.event.clear()
                     time.sleep(1)
                     state = 2
+                    time.sleep(3)
+                    state = 0
 
                     continue
                 else:
@@ -381,7 +399,9 @@ while True:
                     pygame.display.flip()
                     pygame.event.clear()
                     time.sleep(1)
-                    state = 3    
+                    state = 3
+                    time.sleep(3)
+                    state = 0    
 
                     continue
     
