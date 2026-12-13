@@ -3,7 +3,7 @@ import pygame
 from teddy_arm_control import cheer
 from button_control import white_button_pressed, yellow_button_pressed, red_button_pressed, green_button_pressed, blue_button_pressed
 #import sys
-#from time import sleep
+from time import sleep
 import random
 from gpiozero import Button
 global a_button_pressed
@@ -160,6 +160,7 @@ while True:
                 screen.blit(spock_button_image, spock_button_rect)
                 pygame.display.flip()
                 pygame.event.clear()
+                time.sleep(1)
                 continue
             if state == 1:
                 player_move_index = 0
@@ -181,6 +182,8 @@ while True:
                     pygame.display.flip()
                     cheer()
                     pygame.event.clear()
+                    time.sleep(1)
+
                     continue
                 else:
                     state = 3    
@@ -195,6 +198,7 @@ while True:
                     screen.blit(player_move_image, player_move_rect)
                     pygame.display.flip()
                     pygame.event.clear()
+                    time.sleep(1)
                     continue
 
 
@@ -218,6 +222,7 @@ while True:
                         pygame.display.flip()
                         cheer()
                         pygame.event.clear()
+                        time.sleep(1)
                         continue
                     else:
                         state = 3    
@@ -232,6 +237,7 @@ while True:
                         screen.blit(player_move_image, player_move_rect)
                         pygame.display.flip()
                         pygame.event.clear()
+                        time.sleep(1)
                         continue
 
 
@@ -257,6 +263,7 @@ while True:
                         pygame.display.flip()
                         cheer()
                         pygame.event.clear()
+                        time.sleep(1)
                         continue
                     else:
                         state = 3    
@@ -271,6 +278,7 @@ while True:
                         screen.blit(player_move_image, player_move_rect)
                         pygame.display.flip()
                         pygame.event.clear()
+                        time.sleep(1)
                         continue
 
 
@@ -298,6 +306,7 @@ while True:
                         pygame.display.flip()
                         cheer()
                         pygame.event.clear()
+                        time.sleep(1)
                         continue
                     else:
                         state = 3    
@@ -312,6 +321,7 @@ while True:
                         screen.blit(player_move_image, player_move_rect)
                         pygame.display.flip()
                         pygame.event.clear()
+                        time.sleep(1)
                         continue
 
 
@@ -335,6 +345,7 @@ while True:
                         pygame.display.flip()
                         cheer()
                         pygame.event.clear()
+                        time.sleep(1)
                         continue
                     else:
                         state = 3    
@@ -349,5 +360,6 @@ while True:
                         screen.blit(player_move_image, player_move_rect)
                         pygame.display.flip()
                         pygame.event.clear()
+                        time.sleep(1)
                         continue
         
