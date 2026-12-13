@@ -10,11 +10,11 @@ from gpiozero import Button
 global a_button_pressed
 a_button_pressed = 5
 
-blue_button = Button(17,bounce_time=0.25)
-yellow_button = Button(27,bounce_time=0.25)
-red_button = Button(22,bounce_time=0.25)
-green_button = Button(23,bounce_time=0.25)
-white_button = Button(24,bounce_time=0.25)
+blue_button = Button(17,bounce_time=0.2)
+yellow_button = Button(27,bounce_time=0.2)
+red_button = Button(22,bounce_time=0.2)
+green_button = Button(23,bounce_time=0.2)
+white_button = Button(24,bounce_time=0.2)
 pygame.init()
 
 options = ("Rock", "Paper", "Scissors", "Lizard", "Spock")
@@ -90,11 +90,11 @@ screen = pygame.display.set_mode((width, height))
 #width = size[0]
 #height = size[1]
 background_color = (255, 252, 91)
-quarter_three = (width/4, height/3)
-quarter_one = (.75 * width, height/3)
-quarter_four = (width/4, .75 * height)
+quarter_three = (width/2, height/4)
+quarter_one = (.75 * width, height/4)
+quarter_four = (width/2, .75 * height)
 quarter_two = (.75* width, .75 * height)
-fifth_one = (.75 * width, .5 * height)
+fifth_one = (2/3 * width, .5 * height)
 fifth_two = (.6 * width, .8 * height)
 fifth_three = (.2 * width, .7 * height)
 fifth_four = (.24 * width, .3 * height)
