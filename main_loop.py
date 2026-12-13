@@ -89,13 +89,18 @@ screen = pygame.display.set_mode((width, height))
 #width = size[0]
 #height = size[1]
 quarter_one = (width/4, height/4)
-quarter_two = (.75 * width, height/4)
-quarter_three = (width/4, .75 * height)
-quarter_four = (.75* width, .75 * height)
+quarter_four = (.75 * width, height/4)
+quarter_two = (width/4, .75 * height)
+quarter_three = (.75* width, .75 * height)
+fifth_one = (2/3 * width, .5 * height)
+fifth_two = (.6 * width, .8 * height)
+fifth_three = (.2 * width, .7 * height)
+fifth_four = (.24 * width, .3 * height)
+fifth_five = (.6 * width, .2 * height)
 
 
-photos = ["pictures/rpsls_button.PNG", "pictures/tic_tac_toe_button.PNG", "pictures/simon_button.PNG", "pictures/fourth_game.PNG", "pictures/rock_button.PNG", "pictures/paper_button.PNG"]
-
+photos = ["pictures/rpsls_button.PNG", "pictures/tic_tac_toe_button.PNG", "pictures/simon_button.PNG", "pictures/trivia.PNG"]
+rpsls_photos = ["pictures/rock.PNG","pictures/paper.PNG","pictures/scissors.PNG","pictures/lizard.PNG","pictures/spock.PNG"]
 #home screen buttons
 rpsls_button = pygame.image.load(photos[0]).convert_alpha()
 rpsls_button_rect = rpsls_button.get_rect()
@@ -107,10 +112,16 @@ blue_button_image = pygame.image.load(photos[3]).convert_alpha()
 blue_button_rect = blue_button_image.get_rect()
 
 #rpsls buttons
-rock_button_image = pygame.image.load(photos[4]).convert_alpha()
+rock_button_image = pygame.image.load(rpsls_photos[0]).convert_alpha()
 rock_button_rect = rock_button_image.get_rect()
-paper_button_image = pygame.image.load(photos[5]).convert_alpha()
+paper_button_image = pygame.image.load(rpsls_photos[1]).convert_alpha()
 paper_button_rect = paper_button_image.get_rect()
+scissors_button_image = pygame.image.load(rpsls_photos[2]).convert_alpha()
+scissors_button_rect = scissors_button_image.get_rect()
+lizard_button_image = pygame.image.load(rpsls_photos[3]).convert_alpha()
+lizard_button_rect = lizard_button_image.get_rect()
+spock_button_image = pygame.image.load(rpsls_photos[4]).convert_alpha()
+spock_button_rect = spock_button_image.get_rect()
 
 result_rpsls = []
 while True:
@@ -137,10 +148,16 @@ while True:
                 teddy_move = random.randint(0,4) # picks random number for teddy's move
 
                 screen.fill((255, 254, 195))
-                rock_button_rect.center = quarter_one
+                rock_button_rect.center = fifth_five
                 screen.blit(rock_button_image, rock_button_rect)
-                paper_button_rect.center = quarter_two
+                paper_button_rect.center = fifth_one
                 screen.blit(paper_button_image, paper_button_rect)
+                scissors_button_rect.center = fifth_two
+                screen.blit(scissors_button_image, scissors_button_rect)
+                lizard_button_rect.center = fifth_four
+                screen.blit(lizard_button_image, lizard_button_rect)
+                spock_button_rect.center = fifth_three
+                screen.blit(spock_button_image, spock_button_rect)
                 pygame.display.flip()
 
                 continue
@@ -150,12 +167,32 @@ while True:
                 #print("Teddy Played " + options[teddy_move] + " & You Played " + options[player_move_index] + " So " + result ) # prints result
                 if result == lose: # checks if player lost
                     state = 2
-                    cheer()  # calls cheer to move arms
+                      # calls cheer to move arms
                     result_rpsls = [player_move_index, teddy_move]
+
+                    teddy_move_image = pygame.image.load(rpsls_photos[teddy_move]).convert_alpha()
+                    teddy_move_rect = teddy_move_image.get_rect()
+                    teddy_move_rect.center = quarter_three
+                    screen.blit(teddy_move_image, teddy_move_rect)
+                    player_move_image = pygame.image.load(rpsls_photos[player_move]).convert_alpha()
+                    player_move_rect = player_move_image.get_rect()
+                    player_move_rect.center = quarter_four
+                    screen.blit(player_move_image, player_move_rect)
+                    pygame.display.flip()
+                    cheer()
                     continue
                 else:
                     state = 3    
                     result_rpsls = [player_move_index, teddy_move]
+                    teddy_move_image = pygame.image.load(rpsls_photos[teddy_move]).convert_alpha()
+                    teddy_move_rect = teddy_move_image.get_rect()
+                    teddy_move_rect.center = quarter_three
+                    screen.blit(teddy_move_image, teddy_move_rect)
+                    player_move_image = pygame.image.load(rpsls_photos[player_move]).convert_alpha()
+                    player_move_rect = player_move_image.get_rect()
+                    player_move_rect.center = quarter_four
+                    screen.blit(player_move_image, player_move_rect)
+                    pygame.display.flip()
                     continue
 
 
@@ -166,12 +203,31 @@ while True:
                         #print("Teddy Played " + options[teddy_move] + " & You Played " + options[player_move_index] + " So " + result ) # prints result
                     if result == lose: # checks if player lost
                         state = 2
-                        cheer()  # calls cheer to move arms
+                      # calls cheer to move arms
                         result_rpsls = [player_move_index, teddy_move]
+                        teddy_move_image = pygame.image.load(rpsls_photos[teddy_move]).convert_alpha()
+                        teddy_move_rect = teddy_move_image.get_rect()
+                        teddy_move_rect.center = quarter_three
+                        screen.blit(teddy_move_image, teddy_move_rect)
+                        player_move_image = pygame.image.load(rpsls_photos[player_move]).convert_alpha()
+                        player_move_rect = player_move_image.get_rect()
+                        player_move_rect.center = quarter_four
+                        screen.blit(player_move_image, player_move_rect)
+                        pygame.display.flip()
+                        cheer()
                         continue
                     else:
                         state = 3    
                         result_rpsls = [player_move_index, teddy_move]
+                        teddy_move_image = pygame.image.load(rpsls_photos[teddy_move]).convert_alpha()
+                        teddy_move_rect = teddy_move_image.get_rect()
+                        teddy_move_rect.center = quarter_three
+                        screen.blit(teddy_move_image, teddy_move_rect)
+                        player_move_image = pygame.image.load(rpsls_photos[player_move]).convert_alpha()
+                        player_move_rect = player_move_image.get_rect()
+                        player_move_rect.center = quarter_four
+                        screen.blit(player_move_image, player_move_rect)
+                        pygame.display.flip()
                         continue
 
 
@@ -184,12 +240,31 @@ while True:
                         #print("Teddy Played " + options[teddy_move] + " & You Played " + options[player_move_index] + " So " + result ) # prints result
                     if result == lose: # checks if player lost
                         state = 2
-                        cheer()  # calls cheer to move arms
+                         # calls cheer to move arms
                         result_rpsls = [player_move_index, teddy_move]
+                        teddy_move_image = pygame.image.load(rpsls_photos[teddy_move]).convert_alpha()
+                        teddy_move_rect = teddy_move_image.get_rect()
+                        teddy_move_rect.center = quarter_three
+                        screen.blit(teddy_move_image, teddy_move_rect)
+                        player_move_image = pygame.image.load(rpsls_photos[player_move]).convert_alpha()
+                        player_move_rect = player_move_image.get_rect()
+                        player_move_rect.center = quarter_four
+                        screen.blit(player_move_image, player_move_rect)
+                        pygame.display.flip()
+                        cheer()
                         continue
                     else:
                         state = 3    
                         result_rpsls = [player_move_index, teddy_move]
+                        teddy_move_image = pygame.image.load(rpsls_photos[teddy_move]).convert_alpha()
+                        teddy_move_rect = teddy_move_image.get_rect()
+                        teddy_move_rect.center = quarter_three
+                        screen.blit(teddy_move_image, teddy_move_rect)
+                        player_move_image = pygame.image.load(rpsls_photos[player_move]).convert_alpha()
+                        player_move_rect = player_move_image.get_rect()
+                        player_move_rect.center = quarter_four
+                        screen.blit(player_move_image, player_move_rect)
+                        pygame.display.flip()
                         continue
 
 
@@ -204,12 +279,31 @@ while True:
                         #print("Teddy Played " + options[teddy_move] + " & You Played " + options[player_move_index] + " So " + result ) # prints result
                     if result == lose: # checks if player lost
                         state = 2
-                        cheer()  # calls cheer to move arms
+                     # calls cheer to move arms
                         result_rpsls = [player_move_index, teddy_move]
+                        teddy_move_image = pygame.image.load(rpsls_photos[teddy_move]).convert_alpha()
+                        teddy_move_rect = teddy_move_image.get_rect()
+                        teddy_move_rect.center = quarter_three
+                        screen.blit(teddy_move_image, teddy_move_rect)
+                        player_move_image = pygame.image.load(rpsls_photos[player_move]).convert_alpha()
+                        player_move_rect = player_move_image.get_rect()
+                        player_move_rect.center = quarter_four
+                        screen.blit(player_move_image, player_move_rect)
+                        pygame.display.flip()
+                        cheer()
                         continue
                     else:
                         state = 3    
                         result_rpsls = [player_move_index, teddy_move]
+                        teddy_move_image = pygame.image.load(rpsls_photos[teddy_move]).convert_alpha()
+                        teddy_move_rect = teddy_move_image.get_rect()
+                        teddy_move_rect.center = quarter_three
+                        screen.blit(teddy_move_image, teddy_move_rect)
+                        player_move_image = pygame.image.load(rpsls_photos[player_move]).convert_alpha()
+                        player_move_rect = player_move_image.get_rect()
+                        player_move_rect.center = quarter_four
+                        screen.blit(player_move_image, player_move_rect)
+                        pygame.display.flip()
                         continue
 
 
@@ -221,11 +315,29 @@ while True:
                         #print("Teddy Played " + options[teddy_move] + " & You Played " + options[player_move_index] + " So " + result ) # prints result
                     if result == lose: # checks if player lost
                         state = 2
-                        cheer()  # calls cheer to move arms
                         result_rpsls = [player_move_index, teddy_move]
+                        teddy_move_image = pygame.image.load(rpsls_photos[teddy_move]).convert_alpha()
+                        teddy_move_rect = teddy_move_image.get_rect()
+                        teddy_move_rect.center = quarter_three
+                        screen.blit(teddy_move_image, teddy_move_rect)
+                        player_move_image = pygame.image.load(rpsls_photos[player_move]).convert_alpha()
+                        player_move_rect = player_move_image.get_rect()
+                        player_move_rect.center = quarter_four
+                        screen.blit(player_move_image, player_move_rect)
+                        pygame.display.flip()
+                        cheer()
                         continue
                     else:
                         state = 3    
                         result_rpsls = [player_move_index, teddy_move]
+                        teddy_move_image = pygame.image.load(rpsls_photos[teddy_move]).convert_alpha()
+                        teddy_move_rect = teddy_move_image.get_rect()
+                        teddy_move_rect.center = quarter_three
+                        screen.blit(teddy_move_image, teddy_move_rect)
+                        player_move_image = pygame.image.load(rpsls_photos[player_move]).convert_alpha()
+                        player_move_rect = player_move_image.get_rect()
+                        player_move_rect.center = quarter_four
+                        screen.blit(player_move_image, player_move_rect)
+                        pygame.display.flip()
                         continue
         
