@@ -88,10 +88,10 @@ pygame.display.init()
 screen = pygame.display.set_mode((width, height))
 #width = size[0]
 #height = size[1]
-quarter_one = (width/4, height/4)
-quarter_four = (.75 * width, height/4)
+quarter_three = (width/4, height/4)
+quarter_one = (.75 * width, height/4)
 quarter_two = (width/4, .75 * height)
-quarter_three = (.75* width, .75 * height)
+quarter_four = (.75* width, .75 * height)
 fifth_one = (2/3 * width, .5 * height)
 fifth_two = (.6 * width, .8 * height)
 fifth_three = (.2 * width, .7 * height)
@@ -127,13 +127,13 @@ result_rpsls = []
 while True:
     if state == 0:
         screen.fill((255, 254, 195))
-        rpsls_button_rect.center = quarter_four
+        rpsls_button_rect.center = quarter_one
         screen.blit(rpsls_button, rpsls_button_rect)
-        red_button_rect.center = quarter_three
+        red_button_rect.center = quarter_two
         screen.blit(red_button_image, red_button_rect)
-        green_button_rect.center = quarter_one
+        green_button_rect.center = quarter_three
         screen.blit(green_button_image, green_button_rect)
-        blue_button_rect.center = quarter_two
+        blue_button_rect.center = quarter_four
         screen.blit(blue_button_image, blue_button_rect)
 
         pygame.display.flip()
@@ -159,7 +159,7 @@ while True:
                 spock_button_rect.center = fifth_three
                 screen.blit(spock_button_image, spock_button_rect)
                 pygame.display.flip()
-
+                pygame.event.clear()
                 continue
             if state == 1:
                 player_move_index = 0
@@ -180,6 +180,7 @@ while True:
                     screen.blit(player_move_image, player_move_rect)
                     pygame.display.flip()
                     cheer()
+                    pygame.event.clear()
                     continue
                 else:
                     state = 3    
@@ -193,6 +194,7 @@ while True:
                     player_move_rect.center = quarter_four
                     screen.blit(player_move_image, player_move_rect)
                     pygame.display.flip()
+                    pygame.event.clear()
                     continue
 
 
@@ -215,6 +217,7 @@ while True:
                         screen.blit(player_move_image, player_move_rect)
                         pygame.display.flip()
                         cheer()
+                        pygame.event.clear()
                         continue
                     else:
                         state = 3    
@@ -228,6 +231,7 @@ while True:
                         player_move_rect.center = quarter_four
                         screen.blit(player_move_image, player_move_rect)
                         pygame.display.flip()
+                        pygame.event.clear()
                         continue
 
 
@@ -252,6 +256,7 @@ while True:
                         screen.blit(player_move_image, player_move_rect)
                         pygame.display.flip()
                         cheer()
+                        pygame.event.clear()
                         continue
                     else:
                         state = 3    
@@ -265,6 +270,7 @@ while True:
                         player_move_rect.center = quarter_four
                         screen.blit(player_move_image, player_move_rect)
                         pygame.display.flip()
+                        pygame.event.clear()
                         continue
 
 
@@ -291,6 +297,7 @@ while True:
                         screen.blit(player_move_image, player_move_rect)
                         pygame.display.flip()
                         cheer()
+                        pygame.event.clear()
                         continue
                     else:
                         state = 3    
@@ -304,6 +311,7 @@ while True:
                         player_move_rect.center = quarter_four
                         screen.blit(player_move_image, player_move_rect)
                         pygame.display.flip()
+                        pygame.event.clear()
                         continue
 
 
@@ -326,6 +334,7 @@ while True:
                         screen.blit(player_move_image, player_move_rect)
                         pygame.display.flip()
                         cheer()
+                        pygame.event.clear()
                         continue
                     else:
                         state = 3    
@@ -339,5 +348,6 @@ while True:
                         player_move_rect.center = quarter_four
                         screen.blit(player_move_image, player_move_rect)
                         pygame.display.flip()
+                        pygame.event.clear()
                         continue
         
