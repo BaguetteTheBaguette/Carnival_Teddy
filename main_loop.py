@@ -89,7 +89,7 @@ pygame.display.init()
 screen = pygame.display.set_mode((width, height))
 #width = size[0]
 #height = size[1]
-background_color = (255, 254, 195)
+background_color = (255, 252, 91)
 quarter_three = (width/4, height/4)
 quarter_one = (.75 * width, height/4)
 quarter_four = (width/4, .75 * height)
