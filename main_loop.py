@@ -10,11 +10,11 @@ from gpiozero import Button
 global a_button_pressed
 a_button_pressed = 5
 
-blue_button = Button(17)
-yellow_button = Button(27)
-red_button = Button(22)
-green_button = Button(23)
-white_button = Button(24)
+blue_button = Button(17,bounce_time=0.25)
+yellow_button = Button(27,bounce_time=0.25)
+red_button = Button(22,bounce_time=0.25)
+green_button = Button(23,bounce_time=0.25)
+white_button = Button(24,bounce_time=0.25)
 pygame.init()
 
 options = ("Rock", "Paper", "Scissors", "Lizard", "Spock")
