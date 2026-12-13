@@ -3,6 +3,7 @@ import pygame
 from teddy_arm_control import cheer
 from button_control import white_button_pressed, yellow_button_pressed, red_button_pressed, green_button_pressed, blue_button_pressed
 #import sys
+import time
 from time import sleep
 import random
 from gpiozero import Button
