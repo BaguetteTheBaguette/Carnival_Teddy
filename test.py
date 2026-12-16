@@ -83,5 +83,12 @@ while True:
     for event in pygame.event.get():
  
         if event.type == yellow_pressed:
-            print("pressed")
-            
+            print("yellow pressed")
+        if event.type == blue_pressed:
+            print("blue pressed")
+        if event.type == red_pressed:
+            print("red pressed")
+        if event.type == green_pressed:
+            print("green pressed")
+        if event.type == white_pressed:
+            print("white pressed")
