@@ -24,7 +24,7 @@ green_led = LED(6)
 # white_led = LED(19)
 pygame.init()
 
-)
+
 
 
 yellow_pressed = pygame.USEREVENT + 1 
@@ -82,5 +82,5 @@ def blue_button_pressed():
 
 while True:    
     if event.type == yellow_pressed:
-            print(pressed)
+            print("pressed")
            
