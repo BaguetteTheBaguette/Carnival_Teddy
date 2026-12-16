@@ -1,7 +1,6 @@
 #from rock_paper_scissors_lizard_spock import play_rpsls
 import pygame
 from teddy_arm_control import cheer
-from button_control import white_button_pressed, yellow_button_pressed, red_button_pressed, green_button_pressed, blue_button_pressed
 import sys
 import time
 from time import sleep
@@ -34,11 +33,6 @@ green_pressed = pygame.USEREVENT + 4
 blue_pressed = pygame.USEREVENT + 5 
 any_pressed = pygame.USEREVENT + 6
 
-yellow_button.when_pressed = yellow_button_pressed 
-white_button.when_pressed = white_button_pressed 
-red_button.when_pressed = red_button_pressed 
-green_button.when_pressed = green_button_pressed 
-blue_button.when_pressed = blue_button_pressed 
 
 
 def yellow_button_pressed():
@@ -76,11 +70,16 @@ def blue_button_pressed():
     a_button_pressed = 4
     ADD_blue = pygame.event.Event(blue_pressed)
     pygame.event.post(ADD_blue)
-    
+ 
+yellow_button.when_pressed = yellow_button_pressed 
+white_button.when_pressed = white_button_pressed 
+red_button.when_pressed = red_button_pressed 
+green_button.when_pressed = green_button_pressed 
+blue_button.when_pressed = blue_button_pressed    
 
 
 
 while True:    
-    if Event.type == yellow_pressed:
-            print("pressed")
+    if event.type == yellow_pressed:
+        print("pressed")
            
