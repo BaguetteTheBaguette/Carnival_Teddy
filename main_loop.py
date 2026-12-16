@@ -8,7 +8,7 @@ from time import sleep
 import random
 from gpiozero import Button
 from gpiozero import LED
-
+state = 0
 global a_button_pressed
 a_button_pressed = 5
 
