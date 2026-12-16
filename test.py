@@ -12,6 +12,7 @@ state = 0
 global a_button_pressed
 a_button_pressed = 5
 
+blue_button = Button(17,bounce_time=0.2)
 
 yellow_button = Button(27,bounce_time=0.2)
 red_button = Button(22,bounce_time=0.2)
