@@ -146,6 +146,8 @@ while True:
         screen.blit(blue_button_image, blue_button_rect)
 
         pygame.display.flip()
+    
+    
     for event in pygame.event.get():
        
 
@@ -365,11 +367,7 @@ while True:
 
                     continue
             if state == 0: 
-                red_led.on()
-                yellow_led.on()
-                blue_led.on()
-                green_led.on()
-                white_led.on()
+                pass
 
         if event.type == blue_pressed:
             if state == 1:
