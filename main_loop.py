@@ -15,6 +15,11 @@ yellow_button = Button(27,bounce_time=0.2)
 red_button = Button(22,bounce_time=0.2)
 green_button = Button(23,bounce_time=0.2)
 white_button = Button(24,bounce_time=0.2)
+blue_led = LED(5)
+green_led = LED(6)
+yellow_led = LED(26)
+red_led = LED(13)
+white_led = LED(19)
 pygame.init()
 
 options = ("Rock", "Paper", "Scissors", "Lizard", "Spock")
@@ -357,8 +362,12 @@ while True:
                     state = 0    
 
                     continue
-
-
+            if state == 0 
+                red_led.on()
+                yellow_led.on()
+                blue_led.on()
+                green_led.on()
+                white_led.on()
 
         if event.type == blue_pressed:
             if state == 1:
