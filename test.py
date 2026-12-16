@@ -2,7 +2,7 @@
 import pygame
 from teddy_arm_control import cheer
 from button_control import white_button_pressed, yellow_button_pressed, red_button_pressed, green_button_pressed, blue_button_pressed
-#import sys
+import sys
 import time
 from time import sleep
 import random
@@ -13,7 +13,6 @@ global a_button_pressed
 a_button_pressed = 5
 
 blue_button = Button(17,bounce_time=0.2)
-
 yellow_button = Button(27,bounce_time=0.2)
 red_button = Button(22,bounce_time=0.2)
 green_button = Button(23,bounce_time=0.2)
@@ -82,6 +81,6 @@ def blue_button_pressed():
 
 
 while True:    
-    if event.type == yellow_pressed:
+    if Event.type == yellow_pressed:
             print("pressed")
            
