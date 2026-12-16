@@ -79,7 +79,9 @@ blue_button.when_pressed = blue_button_pressed
 
 
 
-while True:    
-    if event.type == yellow_pressed:
-        print("pressed")
-           
+while True:   
+    for event in pygame.event.get():
+ 
+        if event.type == yellow_pressed:
+            print("pressed")
+            
