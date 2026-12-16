@@ -362,7 +362,7 @@ while True:
                     state = 0    
 
                     continue
-            if state == 0 
+            if state == 0: 
                 red_led.on()
                 yellow_led.on()
                 blue_led.on()
