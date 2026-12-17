@@ -108,8 +108,9 @@ fifth_four = (.1 * width, .6 * height)
 fifth_five = (.6 * width, .1 * height)
 
 
-photos = ["pictures/rpsls_button.PNG", "pictures/tic_tac_toe_button.PNG", "pictures/simon_button.PNG", "pictures/trivia.PNG"]
+photos = ["pictures/rpsls_button.PNG", "pictures/tic_tac_toe_button.PNG", "pictures/simon_button.PNG", "pictures/trivia.PNG" ]
 rpsls_photos = ["pictures/rock.PNG","pictures/paper.PNG","pictures/scissors.PNG","pictures/lizard.PNG","pictures/spock.PNG"]
+messages_photos = ["pictures/won.PNG", "pictures/lose.PNG", "pictures/tied.PNG", "pictures/you_played.PNG", "pictures/teddy_played.PNG"]
 #home screen buttons
 rpsls_button = pygame.image.load(photos[0]).convert_alpha()
 rpsls_button_rect = rpsls_button.get_rect()
@@ -131,8 +132,30 @@ lizard_button_image = pygame.image.load(rpsls_photos[3]).convert_alpha()
 lizard_button_rect = lizard_button_image.get_rect()
 spock_button_image = pygame.image.load(rpsls_photos[4]).convert_alpha()
 spock_button_rect = spock_button_image.get_rect()
+#rpsls messages
+won_image = pygame.image.load(messages_photos[0]).convert_alpha()
+won_rect = won_image.get_rect()
+lose_image = pygame.image.load(messages_photos[1]).convert_alpha()
+lose_rect = lose_image.get_rect()
+tied_image = pygame.image.load(messages_photos[2]).convert_alpha()
+tied_rect = tied_image.get_rect()
+you_played_image = pygame.image.load(messages_photos[3]).convert_alpha()
+you_played_rect = you_played_image.get_rect()
+teddy_played_image = pygame.image.load(messages_photos[4]).convert_alpha()
+teddy_played_rect = teddy_played_image.get_rect()
+
 
 result_rpsls = []
+
+
+
+
+
+
+
+
+
+
 while True:
     if state == 0:
         screen.fill(background_color)
@@ -185,13 +208,20 @@ while True:
 
                     teddy_move_image = pygame.image.load(rpsls_photos[teddy_move]).convert_alpha()
                     teddy_move_rect = teddy_move_image.get_rect()
-                    teddy_move_rect.center = quarter_three
+                    teddy_move_rect.center = fifth_four
                     screen.blit(teddy_move_image, teddy_move_rect)
                     player_move_image = pygame.image.load(rpsls_photos[player_move_index]).convert_alpha()
                     player_move_rect = player_move_image.get_rect()
-                    player_move_rect.center = quarter_four
+                    player_move_rect.center = fifth_three
                     screen.blit(player_move_image, player_move_rect)
+                    player_move_rect.center = quarter_two
+                    screen.blit(you_played_image, you_played_rect)
+                    teddy_played_rect.center = quarter_one
+                    screen.blit(teddy_played_image, teddy_played_rect)
+                    lose_rect.center = fifth_one
+                    screen.blit(lose_image, lose_rect)
                     pygame.display.flip()
+
                     cheer()
                     pygame.event.clear()
                     time.sleep(1)
@@ -204,12 +234,24 @@ while True:
                     screen.fill(background_color)
                     teddy_move_image = pygame.image.load(rpsls_photos[teddy_move]).convert_alpha()
                     teddy_move_rect = teddy_move_image.get_rect()
-                    teddy_move_rect.center = quarter_three
+                    teddy_move_rect.center = fifth_four
                     screen.blit(teddy_move_image, teddy_move_rect)
                     player_move_image = pygame.image.load(rpsls_photos[player_move_index]).convert_alpha()
                     player_move_rect = player_move_image.get_rect()
-                    player_move_rect.center = quarter_four
+                    player_move_rect.center = fifth_three
                     screen.blit(player_move_image, player_move_rect)
+
+                    player_move_rect.center = quarter_two
+                    screen.blit(you_played_image, you_played_rect)
+                    teddy_played_rect.center = quarter_one
+                    screen.blit(teddy_played_image, teddy_played_rect)
+
+                    if result == tie:
+                        tied_rect.center = fifth_one
+                        screen.blit(tied_image, tied_rect)
+                    else:
+                        won_rect.center = fifth_one
+                        screen.blit(won_image, won_rect)
                     pygame.display.flip()
                     pygame.event.clear()
                     time.sleep(1)
@@ -232,13 +274,19 @@ while True:
                     screen.fill(background_color)
                     teddy_move_image = pygame.image.load(rpsls_photos[teddy_move]).convert_alpha()
                     teddy_move_rect = teddy_move_image.get_rect()
-                    teddy_move_rect.center = quarter_three
+                    teddy_move_rect.center = fifth_four
                     screen.blit(teddy_move_image, teddy_move_rect)
                     player_move_image = pygame.image.load(rpsls_photos[player_move_index]).convert_alpha()
                     player_move_rect = player_move_image.get_rect()
-                    player_move_rect.center = quarter_four
+                    player_move_rect.center = fifth_three
                     screen.blit(player_move_image, player_move_rect)
                     pygame.display.flip()
+                    player_move_rect.center = quarter_two
+                    screen.blit(you_played_image, you_played_rect)
+                    teddy_played_rect.center = quarter_one
+                    screen.blit(teddy_played_image, teddy_played_rect)
+                    lose_rect.center = fifth_one
+                    screen.blit(lose_image, lose_rect)
                     cheer()
                     pygame.event.clear()
                     time.sleep(1)
@@ -252,12 +300,24 @@ while True:
                     result_rpsls = [player_move_index, teddy_move]
                     teddy_move_image = pygame.image.load(rpsls_photos[teddy_move]).convert_alpha()
                     teddy_move_rect = teddy_move_image.get_rect()
-                    teddy_move_rect.center = quarter_three
+                    teddy_move_rect.center = fifth_four
                     screen.blit(teddy_move_image, teddy_move_rect)
                     player_move_image = pygame.image.load(rpsls_photos[player_move_index]).convert_alpha()
                     player_move_rect = player_move_image.get_rect()
-                    player_move_rect.center = quarter_four
+                    player_move_rect.center = fifth_three
                     screen.blit(player_move_image, player_move_rect)
+
+                    player_move_rect.center = quarter_two
+                    screen.blit(you_played_image, you_played_rect)
+                    teddy_played_rect.center = quarter_one
+                    screen.blit(teddy_played_image, teddy_played_rect)
+
+                    if result == tie:
+                        tied_rect.center = fifth_one
+                        screen.blit(tied_image, tied_rect)
+                    else:
+                        won_rect.center = fifth_one
+                        screen.blit(won_image, won_rect)
                     pygame.display.flip()
                     pygame.event.clear()
                     time.sleep(1)
@@ -281,13 +341,25 @@ while True:
                     result_rpsls = [player_move_index, teddy_move]
                     teddy_move_image = pygame.image.load(rpsls_photos[teddy_move]).convert_alpha()
                     teddy_move_rect = teddy_move_image.get_rect()
-                    teddy_move_rect.center = quarter_three
+                    teddy_move_rect.center = fifth_four
                     screen.blit(teddy_move_image, teddy_move_rect)
                     player_move_image = pygame.image.load(rpsls_photos[player_move_index]).convert_alpha()
                     player_move_rect = player_move_image.get_rect()
-                    player_move_rect.center = quarter_four
+                    player_move_rect.center = fifth_three
                     screen.blit(player_move_image, player_move_rect)
+
+                    player_move_rect.center = quarter_two
+                    screen.blit(you_played_image, you_played_rect)
+                    teddy_played_rect.center = quarter_one
+                    screen.blit(teddy_played_image, teddy_played_rect)
+
                     pygame.display.flip()
+                    player_move_rect.center = quarter_two
+                    screen.blit(you_played_image, you_played_rect)
+                    teddy_played_rect.center = quarter_one
+                    screen.blit(teddy_played_image, teddy_played_rect)
+                    lose_rect.center = fifth_one
+                    screen.blit(lose_image, lose_rect)
                     cheer()
                     pygame.event.clear()
                     time.sleep(1)
@@ -301,12 +373,24 @@ while True:
                     result_rpsls = [player_move_index, teddy_move]
                     teddy_move_image = pygame.image.load(rpsls_photos[teddy_move]).convert_alpha()
                     teddy_move_rect = teddy_move_image.get_rect()
-                    teddy_move_rect.center = quarter_three
+                    teddy_move_rect.center = fifth_four
                     screen.blit(teddy_move_image, teddy_move_rect)
                     player_move_image = pygame.image.load(rpsls_photos[player_move_index]).convert_alpha()
                     player_move_rect = player_move_image.get_rect()
-                    player_move_rect.center = quarter_four
+                    player_move_rect.center = fifth_three
                     screen.blit(player_move_image, player_move_rect)
+
+                    player_move_rect.center = quarter_two
+                    screen.blit(you_played_image, you_played_rect)
+                    teddy_played_rect.center = quarter_one
+                    screen.blit(teddy_played_image, teddy_played_rect)
+
+                    if result == tie:
+                        tied_rect.center = fifth_one
+                        screen.blit(tied_image, tied_rect)
+                    else:
+                        won_rect.center = fifth_one
+                        screen.blit(won_image, won_rect)
                     pygame.display.flip()
                     pygame.event.clear()
                     time.sleep(1)
@@ -332,13 +416,19 @@ while True:
                     result_rpsls = [player_move_index, teddy_move]
                     teddy_move_image = pygame.image.load(rpsls_photos[teddy_move]).convert_alpha()
                     teddy_move_rect = teddy_move_image.get_rect()
-                    teddy_move_rect.center = quarter_three
+                    teddy_move_rect.center = fifth_four
                     screen.blit(teddy_move_image, teddy_move_rect)
                     player_move_image = pygame.image.load(rpsls_photos[player_move_index]).convert_alpha()
                     player_move_rect = player_move_image.get_rect()
-                    player_move_rect.center = quarter_four
+                    player_move_rect.center = fifth_three
                     screen.blit(player_move_image, player_move_rect)
                     pygame.display.flip()
+                    player_move_rect.center = quarter_two
+                    screen.blit(you_played_image, you_played_rect)
+                    teddy_played_rect.center = quarter_one
+                    screen.blit(teddy_played_image, teddy_played_rect)
+                    lose_rect.center = fifth_one
+                    screen.blit(lose_image, lose_rect)
                     cheer()
                     pygame.event.clear()
                     time.sleep(1)
@@ -352,12 +442,24 @@ while True:
                     result_rpsls = [player_move_index, teddy_move]
                     teddy_move_image = pygame.image.load(rpsls_photos[teddy_move]).convert_alpha()
                     teddy_move_rect = teddy_move_image.get_rect()
-                    teddy_move_rect.center = quarter_three
+                    teddy_move_rect.center = fifth_four
                     screen.blit(teddy_move_image, teddy_move_rect)
                     player_move_image = pygame.image.load(rpsls_photos[player_move_index]).convert_alpha()
                     player_move_rect = player_move_image.get_rect()
-                    player_move_rect.center = quarter_four
+                    player_move_rect.center = fifth_three
                     screen.blit(player_move_image, player_move_rect)
+
+                    player_move_rect.center = quarter_two
+                    screen.blit(you_played_image, you_played_rect)
+                    teddy_played_rect.center = quarter_one
+                    screen.blit(teddy_played_image, teddy_played_rect)
+
+                    if result == tie:
+                        tied_rect.center = fifth_one
+                        screen.blit(tied_image, tied_rect)
+                    else:
+                        won_rect.center = fifth_one
+                        screen.blit(won_image, won_rect)
                     pygame.display.flip()
                     pygame.event.clear()
                     time.sleep(1)
@@ -379,13 +481,19 @@ while True:
                     result_rpsls = [player_move_index, teddy_move]
                     teddy_move_image = pygame.image.load(rpsls_photos[teddy_move]).convert_alpha()
                     teddy_move_rect = teddy_move_image.get_rect()
-                    teddy_move_rect.center = quarter_three
+                    teddy_move_rect.center = fifth_four
                     screen.blit(teddy_move_image, teddy_move_rect)
                     player_move_image = pygame.image.load(rpsls_photos[player_move_index]).convert_alpha()
                     player_move_rect = player_move_image.get_rect()
-                    player_move_rect.center = quarter_four
+                    player_move_rect.center = fifth_three
                     screen.blit(player_move_image, player_move_rect)
                     pygame.display.flip()
+                    player_move_rect.center = quarter_two
+                    screen.blit(you_played_image, you_played_rect)
+                    teddy_played_rect.center = quarter_one
+                    screen.blit(teddy_played_image, teddy_played_rect)
+                    lose_rect.center = fifth_one
+                    screen.blit(lose_image, lose_rect)
                     cheer()
                     pygame.event.clear()
                     time.sleep(1)
@@ -405,6 +513,18 @@ while True:
                     player_move_rect = player_move_image.get_rect()
                     player_move_rect.center = quarter_four
                     screen.blit(player_move_image, player_move_rect)
+
+                    player_move_rect.center = quarter_two
+                    screen.blit(you_played_image, you_played_rect)
+                    teddy_played_rect.center = quarter_one
+                    screen.blit(teddy_played_image, teddy_played_rect)
+
+                    if result == tie:
+                        tied_rect.center = fifth_one
+                        screen.blit(tied_image, tied_rect)
+                    else:
+                        won_rect.center = fifth_one
+                        screen.blit(won_image, won_rect)
                     pygame.display.flip()
                     pygame.event.clear()
                     time.sleep(1)
