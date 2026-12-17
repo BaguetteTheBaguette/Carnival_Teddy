@@ -246,7 +246,7 @@ while True:
                     teddy_played_rect.center = quarter_one
                     screen.blit(teddy_played_image, teddy_played_rect)
 
-                    if result == tie:
+                    if result == tie_:
                         tied_rect.center = fifth_one
                         screen.blit(tied_image, tied_rect)
                     else:
@@ -312,7 +312,7 @@ while True:
                     teddy_played_rect.center = quarter_one
                     screen.blit(teddy_played_image, teddy_played_rect)
 
-                    if result == tie:
+                    if result == tie_:
                         tied_rect.center = fifth_one
                         screen.blit(tied_image, tied_rect)
                     else:
@@ -385,7 +385,7 @@ while True:
                     teddy_played_rect.center = quarter_one
                     screen.blit(teddy_played_image, teddy_played_rect)
 
-                    if result == tie:
+                    if result == tie_:
                         tied_rect.center = fifth_one
                         screen.blit(tied_image, tied_rect)
                     else:
@@ -454,7 +454,7 @@ while True:
                     teddy_played_rect.center = quarter_one
                     screen.blit(teddy_played_image, teddy_played_rect)
 
-                    if result == tie:
+                    if result == tie_:
                         tied_rect.center = fifth_one
                         screen.blit(tied_image, tied_rect)
                     else:
@@ -519,7 +519,7 @@ while True:
                     teddy_played_rect.center = quarter_one
                     screen.blit(teddy_played_image, teddy_played_rect)
 
-                    if result == tie:
+                    if result == tie_:
                         tied_rect.center = fifth_one
                         screen.blit(tied_image, tied_rect)
                     else:
