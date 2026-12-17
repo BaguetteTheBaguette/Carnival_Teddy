@@ -187,9 +187,9 @@ while True:
                 screen.blit(paper_button_image, paper_button_rect)
                 scissors_button_rect.center = fifth_two
                 screen.blit(scissors_button_image, scissors_button_rect)
-                lizard_button_rect.center = fifth_four
+                lizard_button_rect.center = fifth_three
                 screen.blit(lizard_button_image, lizard_button_rect)
-                spock_button_rect.center = fifth_three
+                spock_button_rect.center = fifth_four
                 screen.blit(spock_button_image, spock_button_rect)
                 pygame.display.flip()
                 pygame.event.clear()
