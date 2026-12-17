@@ -102,9 +102,9 @@ quarter_one = (.75 * width, height/4)
 quarter_four = (width/4, .6 * height)
 quarter_two = (.8* width, .6 * height)
 fifth_one = (5.5/6 * width, .5 * height)
-fifth_two = (.6 * width, .5 * height)
-fifth_three = (.2 * width, .5 * height)
-fifth_four = (.24 * width, .3 * height)
+fifth_two = (.6 * width, .6 * height)
+fifth_three = (.2 * width, .6 * height)
+fifth_four = (.2 * width, .3 * height)
 fifth_five = (.6 * width, .1 * height)
 
 
