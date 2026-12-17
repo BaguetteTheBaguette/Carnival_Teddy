@@ -11,12 +11,12 @@ from gpiozero import LED
 state = 0
 global a_button_pressed
 a_button_pressed = 5
-
-blue_button = Button(17,bounce_time=0.2)
-yellow_button = Button(27,bounce_time=0.2)
-red_button = Button(22,bounce_time=0.2)
-green_button = Button(23,bounce_time=0.2)
-white_button = Button(24,bounce_time=0.2)
+time = .15
+blue_button = Button(17,bounce_time=time)
+yellow_button = Button(27,bounce_time=time)
+red_button = Button(22,bounce_time=time)
+green_button = Button(23,bounce_time=time)
+white_button = Button(24,bounce_time=time)
 blue_led = LED(5)
 green_led = LED(6)
 # yellow_led = LED(26)
