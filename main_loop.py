@@ -110,7 +110,7 @@ fifth_five = (.6 * width, .1 * height)
 
 photos = ["pictures/rpsls_button.PNG", "pictures/tic_tac_toe_button.PNG", "pictures/simon_button.PNG", "pictures/trivia.PNG" ]
 rpsls_photos = ["pictures/rock.PNG","pictures/paper.PNG","pictures/scissors.PNG","pictures/lizard.PNG","pictures/spock.PNG"]
-messages_photos = ["pictures/won.png", "pictures/lose.png", "pictures/tied.png", "pictures/you_played.png", "pictures/teddy_played.png"]
+messages_photos = ["pictures/won.png", "pictures/lose.png", "pictures/tied.png", "pictures/teddy_played.png", "pictures/you_played.png"]
 #home screen buttons
 rpsls_button = pygame.image.load(photos[0]).convert_alpha()
 rpsls_button_rect = rpsls_button.get_rect()
